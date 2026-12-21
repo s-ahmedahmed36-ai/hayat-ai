@@ -1,9 +1,9 @@
 // Priority engine. Every score is explainable: the UI shows the same five
 // factors the engine used, so a reviewer can argue with it.
 
-import { densityAt } from "./store.js?v=202612211622";
-import { nearbySameProblem, textOf } from "./dedupe.js?v=202612211622";
-import { clamp } from "./util.js?v=202612211622";
+import { densityAt } from "./store.js?v=202612211625";
+import { nearbySameProblem, textOf } from "./dedupe.js?v=202612211625";
+import { clamp } from "./util.js?v=202612211625";
 
 export const SEVERITY_BASE = {
   water_leakage: 0.92,

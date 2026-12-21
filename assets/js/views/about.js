@@ -1,8 +1,8 @@
 // About: what is real, what is not, and how the thing is put together.
-import { el, esc } from "../util.js?v=202612211622";
-import { t, getLang } from "../i18n.js?v=202612211622";
-import { reports } from "../store.js?v=202612211622";
-import { duplicateClusters } from "../dedupe.js?v=202612211622";
+import { el, esc } from "../util.js?v=202612211625";
+import { t, getLang } from "../i18n.js?v=202612211625";
+import { reports } from "../store.js?v=202612211625";
+import { duplicateClusters } from "../dedupe.js?v=202612211625";
 
 export async function renderAbout(root) {
   const all = reports();
