@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>CLIP zero-shot evaluation</title>
+<style>body{font-family:system-ui;padding:24px;background:#fbf9f5}pre{background:#fff;padding:12px;border:1px solid #e4ddcf;font-size:12px;white-space:pre-wrap}</style>
+</head><body>
+<h1>CLIP ViT-B/32 zero-shot over the labelled demo photos</h1>
+<p id="status">starting…</p>
+<pre id="out"></pre>
+<script type="module">
+const CDN = "https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2";
+const LABELS = {
+  road_damage: "a photo of a pothole, cracked or damaged asphalt road surface",
+  waste: "a photo of a pile of garbage, litter or dumped waste on a street",
+  water_leakage: "a photo of water leaking, flooding or a burst pipe on a street",
+  lighting: "a photo of a street at night with a broken or unlit street lamp",
+  accessibility: "a photo of a broken pavement, missing ramp or blocked walkway",
+};
+const out = document.getElementById("out");
+const status = document.getElementById("status");
+const log = (s) => { out.textContent += s + "\n"; };
+try {
+  const t0 = performance.now();
+  const { pipeline, env } = await import(CDN);
+  env.allowLocalModels = false;
+  const pipe = await pipeline("zero-shot-image-classification", "Xenova/clip-vit-base-patch32", {
+    quantized: true,
+    progress_callback: (p) => { if (p.status === "progress" && p.total) status.textContent = `downloading ${p.file} ${Math.round(p.loaded / p.total * 100)}%`; },
+  });
+  status.textContent = `model ready in ${Math.round((performance.now() - t0) / 1000)}s`;
+  const credits = await (await fetch("../assets/demo/CREDITS.json")).json();
+  const labels = Object.values(LABELS);
+  const keys = Object.keys(LABELS);
+  const rows = [];
+  for (const item of credits) {
+    const t = performance.now();
+    const res = await pipe("../" + item.file, labels);
+    const mapped = res.map((r) => ({ k: keys[labels.indexOf(r.label)], p: r.score })).sort((a, b) => b.p - a.p);
+    rows.push({ file: item.file, truth: item.category, pred: mapped[0].k, conf: Math.round(mapped[0].p * 100), ok: mapped[0].k === item.category });
+    log(`${item.ok ? "OK " : "MISS"} ${item.file} truth=${item.category} pred=${mapped[0].k} ${Math.round(mapped[0].p * 100)}%  (${Math.round(performance.now() - t)}ms)  ${mapped.map(m => m.k + ":" + Math.round(m.p * 100)).join(" ")}`);
+  }
+  const correct = rows.filter((r) => r.ok).length;
+  status.textContent = `accuracy ${correct}/${rows.length} = ${(correct / rows.length * 100).toFixed(1)}%`;
+  window.__clipEval = { ok: true, correct, total: rows.length, rows };
+} catch (e) {
+  status.textContent = "FAILED: " + e.message;
+  window.__clipEval = { ok: false, error: e.message };
+}
+</script></body></html>
