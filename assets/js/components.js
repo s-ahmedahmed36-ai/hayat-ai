@@ -1,9 +1,9 @@
 // Shared UI pieces: category colours, badges, report rows, priority breakdown.
 // These return HTML strings; the caller escapes any user text before inserting it.
-import { el, esc } from "./util.js";
-import { t, pick, fmtNum, fmtDateTime, relTime, getLang } from "./i18n.js";
-import { LEVEL_COLOR } from "./priority.js";
-import { districts } from "./store.js";
+import { el, esc } from "./util.js?v=202612211610";
+import { t, pick, fmtNum, fmtDateTime, relTime, getLang } from "./i18n.js?v=202612211610";
+import { LEVEL_COLOR } from "./priority.js?v=202612211610";
+import { districts } from "./store.js?v=202612211610";
 
 export const CAT_COLORS = {
   road_damage: "#c4622d",

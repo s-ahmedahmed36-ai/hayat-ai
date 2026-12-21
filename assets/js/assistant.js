@@ -1,10 +1,10 @@
 // Bilingual assistant. It reads the same data the rest of the app reads and
 // answers from it; when it has no grounded answer it says so instead of guessing.
-import { el, esc, haversine } from "./util.js";
-import { t, pick, getLang, fmtDate, fmtNum } from "./i18n.js";
-import { reports, byId, districts } from "./store.js";
-import { priority } from "./priority.js";
-import { catLabel, statusLabel, priLabel, CAT_COLORS } from "./components.js";
+import { el, esc, haversine } from "./util.js?v=202612211610";
+import { t, pick, getLang, fmtDate, fmtNum } from "./i18n.js?v=202612211610";
+import { reports, byId, districts } from "./store.js?v=202612211610";
+import { priority } from "./priority.js?v=202612211610";
+import { catLabel, statusLabel, priLabel, CAT_COLORS } from "./components.js?v=202612211610";
 
 const INTENTS = [
   { id: "how", re: /(أبلّغ|ابلغ|أبلغ|بلاغ جديد|how.*report|report.*how|submit|أقدم بلاغ)/i },
