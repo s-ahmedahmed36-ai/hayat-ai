@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>MobileNet kNN experiment</title>
+<style>body{font-family:system-ui;padding:24px;background:#fbf9f5}pre{background:#fff;padding:12px;border:1px solid #e4ddcf;font-size:12px;overflow:auto}</style>
+</head><body>
+<h1>MobileNetV2 embeddings + kNN over the labelled demo photos</h1>
+<p id="status">loading model…</p>
+<pre id="out"></pre>
+<script type="module">
+const CDN = "https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2";
+const out = document.getElementById("out");
+const status = document.getElementById("status");
+const log = (s) => { out.textContent += s + "\n"; };
+
+try {
+  const { pipeline, env } = await import(CDN);
+  env.allowLocalModels = false;
+  const t0 = performance.now();
+  const clf = await pipeline("image-classification", "Xenova/mobilenet_v2_1.0_224", {
+    quantized: true,
+    progress_callback: (p) => { if (p.status === "progress" && p.total) status.textContent = `downloading ${p.file} ${Math.round(p.loaded / p.total * 100)}%`; },
+  });
+  status.textContent = `model ready in ${Math.round(performance.now() - t0)} ms`;
+  const credits = await (await fetch("../assets/demo/CREDITS.json")).json();
+  const rows = [];
+  for (const item of credits) {
+    const url = "../" + item.file;
+    const res = await clf(url, { topk: 5 });
+    rows.push({ file: item.file, truth: item.category, top: res.map((r) => `${r.label}:${r.score.toFixed(3)}`) });
+    log(`${item.file} truth=${item.category}\n   ${res.map((r) => r.label + " " + r.score.toFixed(2)).join(" | ")}`);
+  }
+  window.__exp = { ok: true, rows };
+} catch (e) {
+  status.textContent = "FAILED: " + e.message;
+  window.__exp = { ok: false, error: e.message };
+}
+</script></body></html>
