@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>HAYAT Vision — evaluation harness</title>
+<style>
+  body { font-family: ui-sans-serif, system-ui, sans-serif; margin: 0; padding: 28px; background: #fbf9f5; color: #0b1a24; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.lede { color: #46586a; margin: 0 0 20px; max-width: 70ch; }
+  table { border-collapse: collapse; font-size: 13px; background: #fff; border: 1px solid #e4ddcf; }
+  th, td { padding: 7px 10px; border-bottom: 1px solid #efe9dd; text-align: left; }
+  th { background: #f5f1e8; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+  .ok { color: #1f6b4b; font-weight: 600; }
+  .bad { color: #a8242f; font-weight: 600; }
+  .big { font-size: 40px; font-weight: 700; letter-spacing: -.03em; }
+  .grid { display: flex; gap: 34px; align-items: flex-start; flex-wrap: wrap; }
+  img.thumb { width: 54px; height: 40px; object-fit: cover; border-radius: 5px; }
+  code { background: #f5f1e8; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>HAYAT Vision Lite — evaluation</h1>
+<p class="lede">
+  Runs the on-device classifier over the labelled demo photographs (three per category, openly licensed
+  street photos). This measures a transparent feature model, not a trained neural network — it is a
+  sanity check of the shipped engine on the images in this repository, not a benchmark.
+</p>
+<div id="out">Loading…</div>
+<script type="module" src="./eval.js"></script>
+</body>
+</html>
