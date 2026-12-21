@@ -1,0 +1,4701 @@
+{
+ "meta": {
+  "name": "HAYAT AI",
+  "tagline": "Technology That Makes Life Better.",
+  "generated_at": "2026-12-21T15:00:00Z",
+  "notice": "DEMO DATA. Every report, name and response time below is generated sample data placed near real Cairo district centres. Nothing here is a municipal record.",
+  "version": 1
+ },
+ "districts": [
+  {
+   "id": "downtown",
+   "name_en": "Downtown",
+   "name_ar": "وسط البلد",
+   "lat": 30.0444,
+   "lng": 31.2357,
+   "population_proxy": 18000
+  },
+  {
+   "id": "zamalek",
+   "name_en": "Zamalek",
+   "name_ar": "الزمالك",
+   "lat": 30.0606,
+   "lng": 31.2197,
+   "population_proxy": 9000
+  },
+  {
+   "id": "dokki",
+   "name_en": "Dokki",
+   "name_ar": "الدقي",
+   "lat": 30.038,
+   "lng": 31.2118,
+   "population_proxy": 22000
+  },
+  {
+   "id": "mohandessin",
+   "name_en": "Mohandessin",
+   "name_ar": "المهندسين",
+   "lat": 30.0561,
+   "lng": 31.2003,
+   "population_proxy": 16000
+  },
+  {
+   "id": "agouza",
+   "name_en": "Agouza",
+   "name_ar": "العجوزة",
+   "lat": 30.0477,
+   "lng": 31.209,
+   "population_proxy": 20000
+  },
+  {
+   "id": "giza",
+   "name_en": "Giza",
+   "name_ar": "الجيزة",
+   "lat": 30.0131,
+   "lng": 31.2089,
+   "population_proxy": 24000
+  },
+  {
+   "id": "faisal",
+   "name_en": "Faisal",
+   "name_ar": "فيصل",
+   "lat": 30.011,
+   "lng": 31.187,
+   "population_proxy": 26000
+  },
+  {
+   "id": "maadi",
+   "name_en": "Maadi",
+   "name_ar": "المعادي",
+   "lat": 29.9602,
+   "lng": 31.2569,
+   "population_proxy": 12000
+  },
+  {
+   "id": "nasr_city",
+   "name_en": "Nasr City",
+   "name_ar": "مدينة نصر",
+   "lat": 30.0511,
+   "lng": 31.3656,
+   "population_proxy": 15000
+  },
+  {
+   "id": "heliopolis",
+   "name_en": "Heliopolis",
+   "name_ar": "مصر الجديدة",
+   "lat": 30.0911,
+   "lng": 31.3342,
+   "population_proxy": 13000
+  },
+  {
+   "id": "shubra",
+   "name_en": "Shubra",
+   "name_ar": "شبرا",
+   "lat": 30.1076,
+   "lng": 31.245,
+   "population_proxy": 30000
+  },
+  {
+   "id": "new_cairo",
+   "name_en": "New Cairo",
+   "name_ar": "القاهرة الجديدة",
+   "lat": 30.03,
+   "lng": 31.47,
+   "population_proxy": 6000
+  },
+  {
+   "id": "october",
+   "name_en": "6th of October",
+   "name_ar": "٦ أكتوبر",
+   "lat": 29.9285,
+   "lng": 30.9188,
+   "population_proxy": 5000
+  },
+  {
+   "id": "helwan",
+   "name_en": "Helwan",
+   "name_ar": "حلوان",
+   "lat": 29.8414,
+   "lng": 31.3008,
+   "population_proxy": 11000
+  },
+  {
+   "id": "abbassia",
+   "name_en": "Abbassia",
+   "name_ar": "العباسية",
+   "lat": 30.07,
+   "lng": 31.28,
+   "population_proxy": 21000
+  },
+  {
+   "id": "mokattam",
+   "name_en": "Mokattam",
+   "name_ar": "المقطم",
+   "lat": 30.01,
+   "lng": 31.29,
+   "population_proxy": 10000
+  },
+  {
+   "id": "manial",
+   "name_en": "Manial",
+   "name_ar": "المنيل",
+   "lat": 30.02,
+   "lng": 31.23,
+   "population_proxy": 14000
+  },
+  {
+   "id": "sayeda_zeinab",
+   "name_en": "Sayeda Zeinab",
+   "name_ar": "السيدة زينب",
+   "lat": 30.03,
+   "lng": 31.24,
+   "population_proxy": 19000
+  },
+  {
+   "id": "rod_el_farag",
+   "name_en": "Rod El Farag",
+   "name_ar": "روض الفرج",
+   "lat": 30.08,
+   "lng": 31.24,
+   "population_proxy": 23000
+  },
+  {
+   "id": "ain_shams",
+   "name_en": "Ain Shams",
+   "name_ar": "عين شمس",
+   "lat": 30.12,
+   "lng": 31.32,
+   "population_proxy": 25000
+  }
+ ],
+ "reports": [
+  {
+   "id": "HAY-1145",
+   "category": "lighting",
+   "description": {
+    "ar": "نور العمود بيقطع ويشتغل طول الليل وبيصدر صوت طقطقة، فيه خطر من الكابل.",
+    "en": "The lamp flickers all night with a crackling sound; the cable looks unsafe."
+   },
+   "lat": 30.092853,
+   "lng": 31.335439,
+   "district_id": "heliopolis",
+   "photo": "assets/demo/lighting-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-12-20T03:08:00Z",
+   "updated_at": "2026-12-22T05:08:00Z",
+   "resolved_at": "2026-12-22T05:08:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.58,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 5",
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 10,
+   "history": [
+    {
+     "at": "2026-12-20T03:08:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-20T23:08:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-21T12:08:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 5."
+    },
+    {
+     "at": "2026-12-21T22:08:00Z",
+     "status": "in_progress",
+     "by": "Lighting team 5",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-12-22T05:08:00Z",
+     "status": "resolved",
+     "by": "Lighting team 5",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1084",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.023314,
+   "lng": 31.23589,
+   "district_id": "manial",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "in_progress",
+   "created_at": "2026-12-13T01:46:00Z",
+   "updated_at": "2026-12-16T07:46:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.71,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": "Nour H.",
+   "confirmations": 7,
+   "history": [
+    {
+     "at": "2026-12-13T01:46:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-13T03:46:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-13T10:46:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-12-16T07:46:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1179",
+   "category": "lighting",
+   "description": {
+    "ar": "عمود الإنارة مطفأ من أسبوعين والشارع كله ضلمة بالليل، والنسوان مش قادرة تمشي فيه لوحدها.",
+    "en": "The street light has been out for two weeks and the whole street is dark at night; residents avoid walking it alone."
+   },
+   "lat": 30.124415,
+   "lng": 31.32729,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/lighting-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-12-12T13:35:00Z",
+   "updated_at": "2026-12-13T06:35:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.67,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 8,
+   "history": [
+    {
+     "at": "2026-12-12T13:35:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-13T06:35:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1286",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 30.050795,
+   "lng": 31.367736,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-12-12T02:24:00Z",
+   "updated_at": "2026-12-12T02:24:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.63,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 7,
+   "history": [
+    {
+     "at": "2026-12-12T02:24:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1006"
+  },
+  {
+   "id": "HAY-1006",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 30.051441,
+   "lng": 31.367209,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-12-11T21:24:00Z",
+   "updated_at": "2026-12-12T14:24:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.87,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": "Youssef K.",
+   "confirmations": 7,
+   "history": [
+    {
+     "at": "2026-12-11T21:24:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-12T14:24:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1273",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 30.089009,
+   "lng": 31.331284,
+   "district_id": "heliopolis",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "submitted",
+   "created_at": "2026-12-11T11:32:00Z",
+   "updated_at": "2026-12-11T11:32:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.68,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 12,
+   "history": [
+    {
+     "at": "2026-12-11T11:32:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1176",
+   "category": "road_damage",
+   "description": {
+    "ar": "الأسفلت متشقق وطالع منه حجارة في نهاية الشارع، والمشكلة بتزيد بعد كل مطر.",
+    "en": "The asphalt is cracked with loose stones at the end of the street. It gets worse after every rain."
+   },
+   "lat": 30.016695,
+   "lng": 31.23188,
+   "district_id": "manial",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "assigned",
+   "created_at": "2026-12-11T10:44:00Z",
+   "updated_at": "2026-12-13T21:44:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.85,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Paving unit B",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-12-11T10:44:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-12T14:44:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-13T21:44:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Paving unit B."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1066",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.027699,
+   "lng": 31.242735,
+   "district_id": "sayeda_zeinab",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "assigned",
+   "created_at": "2026-12-10T20:03:00Z",
+   "updated_at": "2026-12-11T12:03:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.86,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water emergency crew 1",
+   "anonymous": true,
+   "reporter": "Omar S.",
+   "confirmations": 13,
+   "history": [
+    {
+     "at": "2026-12-10T20:03:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-11T06:03:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-11T12:03:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water emergency crew 1."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1237",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 30.08531,
+   "lng": 31.325722,
+   "district_id": "heliopolis",
+   "photo": "assets/demo/waste-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-12-09T07:13:00Z",
+   "updated_at": "2026-12-17T10:13:00Z",
+   "resolved_at": "2026-12-17T10:13:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.66,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Sanitation Unit B",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 15,
+   "history": [
+    {
+     "at": "2026-12-09T07:13:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-10T20:13:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-11T18:13:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit B."
+    },
+    {
+     "at": "2026-12-12T10:13:00Z",
+     "status": "in_progress",
+     "by": "Sanitation Unit B",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-12-17T10:13:00Z",
+     "status": "resolved",
+     "by": "Sanitation Unit B",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1042",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.081363,
+   "lng": 31.241086,
+   "district_id": "rod_el_farag",
+   "photo": "assets/demo/road_damage-3.jpg",
+   "status": "submitted",
+   "created_at": "2026-12-09T04:28:00Z",
+   "updated_at": "2026-12-09T04:28:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.78,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 19,
+   "history": [
+    {
+     "at": "2026-12-09T04:28:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1252",
+   "category": "accessibility",
+   "description": {
+    "ar": "أعمدة وأكشاك واخدة الرصيف كله، والمشاة بينزلوا على الطريق لأن مفيش مساحة للعبور.",
+    "en": "Poles and kiosks take up the whole pavement, so pedestrians step into the road to pass."
+   },
+   "lat": 30.122324,
+   "lng": 31.317348,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/accessibility-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-12-07T14:30:00Z",
+   "updated_at": "2026-12-14T10:30:00Z",
+   "resolved_at": "2026-12-14T10:30:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.71,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Accessibility works",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 13,
+   "history": [
+    {
+     "at": "2026-12-07T14:30:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-09T03:30:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-11T05:30:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Accessibility works."
+    },
+    {
+     "at": "2026-12-13T02:30:00Z",
+     "status": "in_progress",
+     "by": "Accessibility works",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-12-14T10:30:00Z",
+     "status": "resolved",
+     "by": "Accessibility works",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1194",
+   "category": "accessibility",
+   "description": {
+    "ar": "الرصيف مكسور وواطي في مكان عبور المشاة، وعربية الكرسي المتحرك مش قادرة تعدي خالص.",
+    "en": "The pavement is broken and dropped at the pedestrian crossing; a wheelchair cannot get through at all."
+   },
+   "lat": 30.120239,
+   "lng": 31.312902,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/accessibility-1.jpg",
+   "status": "in_progress",
+   "created_at": "2026-12-06T19:20:00Z",
+   "updated_at": "2026-12-10T08:20:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.7,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Pavement unit A",
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-12-06T19:20:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-07T07:20:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-08T08:20:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Pavement unit A."
+    },
+    {
+     "at": "2026-12-10T08:20:00Z",
+     "status": "in_progress",
+     "by": "Pavement unit A",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1296",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 30.12671,
+   "lng": 31.326761,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-12-06T16:31:00Z",
+   "updated_at": "2026-12-06T16:31:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.64,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 4,
+   "history": [
+    {
+     "at": "2026-12-06T16:31:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1027"
+  },
+  {
+   "id": "HAY-1297",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 30.125743,
+   "lng": 31.326376,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-12-06T15:31:00Z",
+   "updated_at": "2026-12-06T15:31:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.91,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-12-06T15:31:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1027"
+  },
+  {
+   "id": "HAY-1214",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.051678,
+   "lng": 31.366546,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/water_leakage-3.jpg",
+   "status": "under_review",
+   "created_at": "2026-12-05T22:07:00Z",
+   "updated_at": "2026-12-06T07:07:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.7,
+    "predicted": "water_leakage",
+    "corrected": true,
+    "corrected_to": "lighting"
+   },
+   "assigned_to": null,
+   "anonymous": false,
+   "reporter": "Mariam A.",
+   "confirmations": 9,
+   "history": [
+    {
+     "at": "2026-12-05T22:07:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-06T07:07:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1295",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 30.125657,
+   "lng": 31.32642,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-12-05T07:31:00Z",
+   "updated_at": "2026-12-05T07:31:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.77,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 4,
+   "history": [
+    {
+     "at": "2026-12-05T07:31:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1027"
+  },
+  {
+   "id": "HAY-1027",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 30.125783,
+   "lng": 31.326547,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-12-05T04:31:00Z",
+   "updated_at": "2026-12-13T06:31:00Z",
+   "resolved_at": "2026-12-13T06:31:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.62,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Roads crew 7",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 12,
+   "history": [
+    {
+     "at": "2026-12-05T04:31:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-06T06:31:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-06T22:31:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Roads crew 7."
+    },
+    {
+     "at": "2026-12-10T12:31:00Z",
+     "status": "in_progress",
+     "by": "Roads crew 7",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-12-13T06:31:00Z",
+     "status": "resolved",
+     "by": "Roads crew 7",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1076",
+   "category": "waste",
+   "description": {
+    "ar": "صندوق الزبالة ممتلئ وبيصب على الأرض، والمكان بيتحول لمقلب صغير كل يومين.",
+    "en": "The bin is full and overflowing onto the pavement; it turns into a small dump every couple of days."
+   },
+   "lat": 30.046275,
+   "lng": 31.206705,
+   "district_id": "agouza",
+   "photo": "assets/demo/waste-3.jpg",
+   "status": "assigned",
+   "created_at": "2026-12-02T21:38:00Z",
+   "updated_at": "2026-12-06T02:38:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.95,
+    "predicted": "waste",
+    "corrected": true,
+    "corrected_to": "road_damage"
+   },
+   "assigned_to": "Sanitation Unit B",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 24,
+   "history": [
+    {
+     "at": "2026-12-02T21:38:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-03T23:38:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-06T02:38:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit B."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1095",
+   "category": "lighting",
+   "description": {
+    "ar": "نور العمود بيقطع ويشتغل طول الليل وبيصدر صوت طقطقة، فيه خطر من الكابل.",
+    "en": "The lamp flickers all night with a crackling sound; the cable looks unsafe."
+   },
+   "lat": 30.034777,
+   "lng": 31.211743,
+   "district_id": "dokki",
+   "photo": "assets/demo/lighting-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-12-01T19:58:00Z",
+   "updated_at": "2026-12-11T13:58:00Z",
+   "resolved_at": "2026-12-11T13:58:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.89,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 1",
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-12-01T19:58:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-12-03T07:58:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-12-03T17:58:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 1."
+    },
+    {
+     "at": "2026-12-06T23:58:00Z",
+     "status": "in_progress",
+     "by": "Lighting team 1",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-12-11T13:58:00Z",
+     "status": "resolved",
+     "by": "Lighting team 1",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1287",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.02722,
+   "lng": 31.47133,
+   "district_id": "new_cairo",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-11-29T08:06:00Z",
+   "updated_at": "2026-11-29T08:06:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.64,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 5,
+   "history": [
+    {
+     "at": "2026-11-29T08:06:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1011"
+  },
+  {
+   "id": "HAY-1049",
+   "category": "accessibility",
+   "description": {
+    "ar": "الرصيف مكسور وواطي في مكان عبور المشاة، وعربية الكرسي المتحرك مش قادرة تعدي خالص.",
+    "en": "The pavement is broken and dropped at the pedestrian crossing; a wheelchair cannot get through at all."
+   },
+   "lat": 30.06103,
+   "lng": 31.207323,
+   "district_id": "mohandessin",
+   "photo": "assets/demo/accessibility-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-28T14:00:00Z",
+   "updated_at": "2026-12-05T10:00:00Z",
+   "resolved_at": "2026-12-05T10:00:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.62,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Accessibility works",
+   "anonymous": true,
+   "reporter": "Mariam A.",
+   "confirmations": 21,
+   "history": [
+    {
+     "at": "2026-11-28T14:00:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-29T22:00:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-30T15:00:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Accessibility works."
+    },
+    {
+     "at": "2026-12-03T01:00:00Z",
+     "status": "in_progress",
+     "by": "Accessibility works",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-12-05T10:00:00Z",
+     "status": "resolved",
+     "by": "Accessibility works",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1011",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.02753,
+   "lng": 31.471028,
+   "district_id": "new_cairo",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "in_progress",
+   "created_at": "2026-11-27T14:06:00Z",
+   "updated_at": "2026-11-29T02:06:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.91,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 2,
+   "history": [
+    {
+     "at": "2026-11-27T14:06:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-28T01:06:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-28T15:06:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-11-29T02:06:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1028",
+   "category": "accessibility",
+   "description": {
+    "ar": "مفيش منحدر عند مدخل المحطة، والسلم عالي والدرج مش آمن لكبار السن.",
+    "en": "There is no ramp at the station entrance; the step is high and the stairs are unsafe for older people."
+   },
+   "lat": 29.926751,
+   "lng": 30.919769,
+   "district_id": "october",
+   "photo": "assets/demo/accessibility-3.jpg",
+   "status": "submitted",
+   "created_at": "2026-11-27T13:03:00Z",
+   "updated_at": "2026-11-27T13:03:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.76,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 24,
+   "history": [
+    {
+     "at": "2026-11-27T13:03:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1253",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 30.04688,
+   "lng": 31.236342,
+   "district_id": "downtown",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-26T18:44:00Z",
+   "updated_at": "2026-11-30T09:44:00Z",
+   "resolved_at": "2026-11-30T09:44:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.59,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 1",
+   "anonymous": true,
+   "reporter": "Mariam A.",
+   "confirmations": 15,
+   "history": [
+    {
+     "at": "2026-11-26T18:44:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-28T04:44:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-29T07:44:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 1."
+    },
+    {
+     "at": "2026-11-29T22:44:00Z",
+     "status": "in_progress",
+     "by": "Lighting team 1",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-30T09:44:00Z",
+     "status": "resolved",
+     "by": "Lighting team 1",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1233",
+   "category": "accessibility",
+   "description": {
+    "ar": "مفيش منحدر عند مدخل المحطة، والسلم عالي والدرج مش آمن لكبار السن.",
+    "en": "There is no ramp at the station entrance; the step is high and the stairs are unsafe for older people."
+   },
+   "lat": 30.041357,
+   "lng": 31.213193,
+   "district_id": "dokki",
+   "photo": "assets/demo/accessibility-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-26T03:00:00Z",
+   "updated_at": "2026-12-03T21:00:00Z",
+   "resolved_at": "2026-12-03T21:00:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.74,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Pavement unit A",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 1,
+   "history": [
+    {
+     "at": "2026-11-26T03:00:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-27T08:00:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-28T21:00:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Pavement unit A."
+    },
+    {
+     "at": "2026-12-02T16:00:00Z",
+     "status": "in_progress",
+     "by": "Pavement unit A",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-12-03T21:00:00Z",
+     "status": "resolved",
+     "by": "Pavement unit A",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1036",
+   "category": "lighting",
+   "description": {
+    "ar": "نور العمود بيقطع ويشتغل طول الليل وبيصدر صوت طقطقة، فيه خطر من الكابل.",
+    "en": "The lamp flickers all night with a crackling sound; the cable looks unsafe."
+   },
+   "lat": 30.025684,
+   "lng": 31.23157,
+   "district_id": "manial",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "submitted",
+   "created_at": "2026-11-24T23:15:00Z",
+   "updated_at": "2026-11-24T23:15:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.79,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": "Mariam A.",
+   "confirmations": 21,
+   "history": [
+    {
+     "at": "2026-11-24T23:15:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1120",
+   "category": "lighting",
+   "description": {
+    "ar": "عمود الإنارة مطفأ من أسبوعين والشارع كله ضلمة بالليل، والنسوان مش قادرة تمشي فيه لوحدها.",
+    "en": "The street light has been out for two weeks and the whole street is dark at night; residents avoid walking it alone."
+   },
+   "lat": 30.028164,
+   "lng": 31.467511,
+   "district_id": "new_cairo",
+   "photo": "assets/demo/lighting-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-11-24T22:59:00Z",
+   "updated_at": "2026-11-25T19:59:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.87,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 9,
+   "history": [
+    {
+     "at": "2026-11-24T22:59:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-25T19:59:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1090",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 30.001985,
+   "lng": 31.283054,
+   "district_id": "mokattam",
+   "photo": "assets/demo/waste-1.jpg",
+   "status": "assigned",
+   "created_at": "2026-11-23T02:59:00Z",
+   "updated_at": "2026-11-24T22:59:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.67,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Sanitation Unit D",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 13,
+   "history": [
+    {
+     "at": "2026-11-23T02:59:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-24T11:59:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-24T22:59:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit D."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1116",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.047359,
+   "lng": 31.230297,
+   "district_id": "downtown",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "in_progress",
+   "created_at": "2026-11-23T01:14:00Z",
+   "updated_at": "2026-11-26T12:14:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.95,
+    "predicted": "water_leakage",
+    "corrected": true,
+    "corrected_to": "water_leakage"
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 12,
+   "history": [
+    {
+     "at": "2026-11-23T01:14:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-23T02:14:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-25T11:14:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-11-26T12:14:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1126",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.0334,
+   "lng": 31.467216,
+   "district_id": "new_cairo",
+   "photo": "assets/demo/road_damage-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-19T10:15:00Z",
+   "updated_at": "2026-11-23T22:15:00Z",
+   "resolved_at": "2026-11-23T22:15:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.86,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Paving unit B",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 8,
+   "history": [
+    {
+     "at": "2026-11-19T10:15:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-20T21:15:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-21T01:15:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Paving unit B."
+    },
+    {
+     "at": "2026-11-22T08:15:00Z",
+     "status": "in_progress",
+     "by": "Paving unit B",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-23T22:15:00Z",
+     "status": "resolved",
+     "by": "Paving unit B",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1115",
+   "category": "waste",
+   "description": {
+    "ar": "صندوق الزبالة ممتلئ وبيصب على الأرض، والمكان بيتحول لمقلب صغير كل يومين.",
+    "en": "The bin is full and overflowing onto the pavement; it turns into a small dump every couple of days."
+   },
+   "lat": 30.042755,
+   "lng": 31.216225,
+   "district_id": "dokki",
+   "photo": "assets/demo/waste-1.jpg",
+   "status": "in_progress",
+   "created_at": "2026-11-19T08:02:00Z",
+   "updated_at": "2026-11-24T08:02:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.68,
+    "predicted": "waste",
+    "corrected": true,
+    "corrected_to": "water_leakage"
+   },
+   "assigned_to": "Cleaning contractor — Zone 4",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-11-19T08:02:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-20T13:02:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-20T17:02:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Cleaning contractor — Zone 4."
+    },
+    {
+     "at": "2026-11-24T08:02:00Z",
+     "status": "in_progress",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1107",
+   "category": "waste",
+   "description": {
+    "ar": "القمامة متراكمة على ناصية الشارع من أكتر من أسبوع، والريحة قوية والمكان بقى بيجذب القطط والذباب.",
+    "en": "Waste has been piling up on the street corner for over a week. The smell is strong and it is attracting cats and flies."
+   },
+   "lat": 30.109304,
+   "lng": 31.245871,
+   "district_id": "shubra",
+   "photo": "assets/demo/waste-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-11-18T14:22:00Z",
+   "updated_at": "2026-11-19T00:22:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.63,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-11-18T14:22:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-19T00:22:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1220",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 30.065009,
+   "lng": 31.287263,
+   "district_id": "abbassia",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "in_progress",
+   "created_at": "2026-11-17T02:49:00Z",
+   "updated_at": "2026-11-20T15:49:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.85,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Roads crew 3",
+   "anonymous": true,
+   "reporter": "Nour H.",
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-11-17T02:49:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-17T05:49:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-17T18:49:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Roads crew 3."
+    },
+    {
+     "at": "2026-11-20T15:49:00Z",
+     "status": "in_progress",
+     "by": "Roads crew 3",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1149",
+   "category": "road_damage",
+   "description": {
+    "ar": "الأسفلت متشقق وطالع منه حجارة في نهاية الشارع، والمشكلة بتزيد بعد كل مطر.",
+    "en": "The asphalt is cracked with loose stones at the end of the street. It gets worse after every rain."
+   },
+   "lat": 30.123301,
+   "lng": 31.322613,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/road_damage-1.jpg",
+   "status": "assigned",
+   "created_at": "2026-11-16T08:58:00Z",
+   "updated_at": "2026-11-18T23:58:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.91,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Roads crew 7",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 11,
+   "history": [
+    {
+     "at": "2026-11-16T08:58:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-17T17:58:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-18T23:58:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Roads crew 7."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1271",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.018363,
+   "lng": 31.213537,
+   "district_id": "giza",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-16T01:53:00Z",
+   "updated_at": "2026-11-24T09:53:00Z",
+   "resolved_at": "2026-11-24T09:53:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.89,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Paving unit B",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 13,
+   "history": [
+    {
+     "at": "2026-11-16T01:53:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-17T02:53:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-17T09:53:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Paving unit B."
+    },
+    {
+     "at": "2026-11-20T14:53:00Z",
+     "status": "in_progress",
+     "by": "Paving unit B",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-24T09:53:00Z",
+     "status": "resolved",
+     "by": "Paving unit B",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1288",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.049744,
+   "lng": 31.370236,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-11-15T07:52:00Z",
+   "updated_at": "2026-11-15T07:52:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.84,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-11-15T07:52:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1018"
+  },
+  {
+   "id": "HAY-1289",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.049832,
+   "lng": 31.370625,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-11-14T09:52:00Z",
+   "updated_at": "2026-11-14T09:52:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.76,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 1,
+   "history": [
+    {
+     "at": "2026-11-14T09:52:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1018"
+  },
+  {
+   "id": "HAY-1290",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.050513,
+   "lng": 31.369794,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-11-13T23:52:00Z",
+   "updated_at": "2026-11-13T23:52:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.88,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-11-13T23:52:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1018"
+  },
+  {
+   "id": "HAY-1137",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 30.057195,
+   "lng": 31.204758,
+   "district_id": "mohandessin",
+   "photo": "assets/demo/waste-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-13T09:52:00Z",
+   "updated_at": "2026-11-22T04:52:00Z",
+   "resolved_at": "2026-11-22T04:52:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.73,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Sanitation Unit D",
+   "anonymous": false,
+   "reporter": "Nour H.",
+   "confirmations": 15,
+   "history": [
+    {
+     "at": "2026-11-13T09:52:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-14T01:52:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-16T09:52:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit D."
+    },
+    {
+     "at": "2026-11-18T20:52:00Z",
+     "status": "in_progress",
+     "by": "Sanitation Unit D",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-22T04:52:00Z",
+     "status": "resolved",
+     "by": "Sanitation Unit D",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1018",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.050029,
+   "lng": 31.37043,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "in_progress",
+   "created_at": "2026-11-13T07:52:00Z",
+   "updated_at": "2026-11-17T22:52:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.91,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": "Youssef K.",
+   "confirmations": 21,
+   "history": [
+    {
+     "at": "2026-11-13T07:52:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-14T13:52:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-15T15:52:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-11-17T22:52:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1226",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 29.933919,
+   "lng": 30.911693,
+   "district_id": "october",
+   "photo": "assets/demo/road_damage-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-12T09:50:00Z",
+   "updated_at": "2026-11-17T06:50:00Z",
+   "resolved_at": "2026-11-17T06:50:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.91,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Roads crew 7",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 1,
+   "history": [
+    {
+     "at": "2026-11-12T09:50:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-13T13:50:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-14T13:50:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Roads crew 7."
+    },
+    {
+     "at": "2026-11-15T02:50:00Z",
+     "status": "in_progress",
+     "by": "Roads crew 7",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-17T06:50:00Z",
+     "status": "resolved",
+     "by": "Roads crew 7",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1186",
+   "category": "accessibility",
+   "description": {
+    "ar": "مفيش منحدر عند مدخل المحطة، والسلم عالي والدرج مش آمن لكبار السن.",
+    "en": "There is no ramp at the station entrance; the step is high and the stairs are unsafe for older people."
+   },
+   "lat": 29.957673,
+   "lng": 31.259554,
+   "district_id": "maadi",
+   "photo": "assets/demo/accessibility-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-11T12:49:00Z",
+   "updated_at": "2026-11-21T01:49:00Z",
+   "resolved_at": "2026-11-21T01:49:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.94,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Pavement unit A",
+   "anonymous": true,
+   "reporter": "Nour H.",
+   "confirmations": 20,
+   "history": [
+    {
+     "at": "2026-11-11T12:49:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-12T00:49:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-13T01:49:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Pavement unit A."
+    },
+    {
+     "at": "2026-11-16T01:49:00Z",
+     "status": "in_progress",
+     "by": "Pavement unit A",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-21T01:49:00Z",
+     "status": "resolved",
+     "by": "Pavement unit A",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1127",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.060745,
+   "lng": 31.218914,
+   "district_id": "zamalek",
+   "photo": "assets/demo/road_damage-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-11-10T18:07:00Z",
+   "updated_at": "2026-11-11T15:07:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.77,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 11,
+   "history": [
+    {
+     "at": "2026-11-10T18:07:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-11T15:07:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1070",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.029836,
+   "lng": 31.240104,
+   "district_id": "sayeda_zeinab",
+   "photo": "assets/demo/water_leakage-3.jpg",
+   "status": "submitted",
+   "created_at": "2026-11-10T12:17:00Z",
+   "updated_at": "2026-11-10T12:17:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.78,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 20,
+   "history": [
+    {
+     "at": "2026-11-10T12:17:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1101",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.021181,
+   "lng": 31.228126,
+   "district_id": "manial",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "in_progress",
+   "created_at": "2026-11-08T11:46:00Z",
+   "updated_at": "2026-11-14T11:46:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.68,
+    "predicted": "water_leakage",
+    "corrected": true,
+    "corrected_to": "waste"
+   },
+   "assigned_to": "Water emergency crew 1",
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 5,
+   "history": [
+    {
+     "at": "2026-11-08T11:46:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-09T04:46:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-11T01:46:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water emergency crew 1."
+    },
+    {
+     "at": "2026-11-14T11:46:00Z",
+     "status": "in_progress",
+     "by": "Water emergency crew 1",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1104",
+   "category": "waste",
+   "description": {
+    "ar": "القمامة متراكمة على ناصية الشارع من أكتر من أسبوع، والريحة قوية والمكان بقى بيجذب القطط والذباب.",
+    "en": "Waste has been piling up on the street corner for over a week. The smell is strong and it is attracting cats and flies."
+   },
+   "lat": 30.068503,
+   "lng": 31.279651,
+   "district_id": "abbassia",
+   "photo": "assets/demo/waste-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-11-07T23:27:00Z",
+   "updated_at": "2026-11-15T00:27:00Z",
+   "resolved_at": "2026-11-15T00:27:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.65,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Cleaning contractor — Zone 4",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 5,
+   "history": [
+    {
+     "at": "2026-11-07T23:27:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-08T21:27:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-11T06:27:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Cleaning contractor — Zone 4."
+    },
+    {
+     "at": "2026-11-14T07:27:00Z",
+     "status": "in_progress",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-15T00:27:00Z",
+     "status": "resolved",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1140",
+   "category": "waste",
+   "description": {
+    "ar": "القمامة متراكمة على ناصية الشارع من أكتر من أسبوع، والريحة قوية والمكان بقى بيجذب القطط والذباب.",
+    "en": "Waste has been piling up on the street corner for over a week. The smell is strong and it is attracting cats and flies."
+   },
+   "lat": 29.965377,
+   "lng": 31.2567,
+   "district_id": "maadi",
+   "photo": "assets/demo/waste-2.jpg",
+   "status": "in_progress",
+   "created_at": "2026-11-01T02:46:00Z",
+   "updated_at": "2026-11-08T00:46:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.74,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Cleaning contractor — Zone 4",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-11-01T02:46:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-11-02T13:46:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-11-04T14:46:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Cleaning contractor — Zone 4."
+    },
+    {
+     "at": "2026-11-08T00:46:00Z",
+     "status": "in_progress",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1250",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 30.053937,
+   "lng": 31.3612,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-10-30T23:49:00Z",
+   "updated_at": "2026-10-31T02:49:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.61,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 19,
+   "history": [
+    {
+     "at": "2026-10-30T23:49:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-31T02:49:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1294",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.103134,
+   "lng": 31.244392,
+   "district_id": "shubra",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-10-30T02:19:00Z",
+   "updated_at": "2026-10-30T02:19:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.66,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 1,
+   "history": [
+    {
+     "at": "2026-10-30T02:19:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1025"
+  },
+  {
+   "id": "HAY-1153",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.120495,
+   "lng": 31.318859,
+   "district_id": "ain_shams",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "rejected",
+   "created_at": "2026-10-28T23:27:00Z",
+   "updated_at": "2026-11-01T12:27:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.74,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 5,
+   "history": [
+    {
+     "at": "2026-10-28T23:27:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-29T02:27:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-31T12:27:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Roads crew 7."
+    },
+    {
+     "at": "2026-11-01T12:27:00Z",
+     "status": "rejected",
+     "by": "Reviewer",
+     "note": "Outside the platform's scope."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1025",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.10261,
+   "lng": 31.243871,
+   "district_id": "shubra",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-28T04:19:00Z",
+   "updated_at": "2026-11-05T19:19:00Z",
+   "resolved_at": "2026-11-05T19:19:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.77,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water emergency crew 1",
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 18,
+   "history": [
+    {
+     "at": "2026-10-28T04:19:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-29T17:19:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-30T14:19:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water emergency crew 1."
+    },
+    {
+     "at": "2026-11-01T10:19:00Z",
+     "status": "in_progress",
+     "by": "Water emergency crew 1",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-05T19:19:00Z",
+     "status": "resolved",
+     "by": "Water emergency crew 1",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1263",
+   "category": "accessibility",
+   "description": {
+    "ar": "الرصيف مكسور وواطي في مكان عبور المشاة، وعربية الكرسي المتحرك مش قادرة تعدي خالص.",
+    "en": "The pavement is broken and dropped at the pedestrian crossing; a wheelchair cannot get through at all."
+   },
+   "lat": 30.077452,
+   "lng": 31.23496,
+   "district_id": "rod_el_farag",
+   "photo": "assets/demo/accessibility-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-27T20:00:00Z",
+   "updated_at": "2026-10-31T17:00:00Z",
+   "resolved_at": "2026-10-31T17:00:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.91,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Pavement unit A",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 11,
+   "history": [
+    {
+     "at": "2026-10-27T20:00:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-27T21:00:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-30T05:00:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Pavement unit A."
+    },
+    {
+     "at": "2026-10-31T14:00:00Z",
+     "status": "in_progress",
+     "by": "Pavement unit A",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-31T17:00:00Z",
+     "status": "resolved",
+     "by": "Pavement unit A",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1110",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 29.841299,
+   "lng": 31.300574,
+   "district_id": "helwan",
+   "photo": "assets/demo/lighting-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-27T14:03:00Z",
+   "updated_at": "2026-11-05T17:03:00Z",
+   "resolved_at": "2026-11-05T17:03:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.91,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 5",
+   "anonymous": false,
+   "reporter": "Youssef K.",
+   "confirmations": 9,
+   "history": [
+    {
+     "at": "2026-10-27T14:03:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-27T21:03:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-28T09:03:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 5."
+    },
+    {
+     "at": "2026-10-31T22:03:00Z",
+     "status": "in_progress",
+     "by": "Lighting team 5",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-11-05T17:03:00Z",
+     "status": "resolved",
+     "by": "Lighting team 5",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1158",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 29.96209,
+   "lng": 31.25852,
+   "district_id": "maadi",
+   "photo": "assets/demo/road_damage-3.jpg",
+   "status": "assigned",
+   "created_at": "2026-10-27T01:58:00Z",
+   "updated_at": "2026-10-30T05:58:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.73,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Roads crew 7",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 17,
+   "history": [
+    {
+     "at": "2026-10-27T01:58:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-28T12:58:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-30T05:58:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Roads crew 7."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1245",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.056437,
+   "lng": 31.216087,
+   "district_id": "zamalek",
+   "photo": "assets/demo/road_damage-3.jpg",
+   "status": "under_review",
+   "created_at": "2026-10-23T03:48:00Z",
+   "updated_at": "2026-10-24T09:48:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.94,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 1,
+   "history": [
+    {
+     "at": "2026-10-23T03:48:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-24T09:48:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1130",
+   "category": "water_leakage",
+   "description": {
+    "ar": "تسريب مياه كبير من تحت الأرض بيغرق نص الشارع، والمياه واصلة لمدخل الجراج.",
+    "en": "A large underground leak is flooding half the street and the water is reaching the garage entrance."
+   },
+   "lat": 30.062974,
+   "lng": 31.196684,
+   "district_id": "mohandessin",
+   "photo": "assets/demo/water_leakage-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-21T09:06:00Z",
+   "updated_at": "2026-10-28T14:06:00Z",
+   "resolved_at": "2026-10-28T14:06:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.9,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": "Mariam A.",
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-10-21T09:06:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-22T16:06:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-23T05:06:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-10-26T19:06:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-28T14:06:00Z",
+     "status": "resolved",
+     "by": "Water Authority — Zone 2",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1166",
+   "category": "waste",
+   "description": {
+    "ar": "القمامة متراكمة على ناصية الشارع من أكتر من أسبوع، والريحة قوية والمكان بقى بيجذب القطط والذباب.",
+    "en": "Waste has been piling up on the street corner for over a week. The smell is strong and it is attracting cats and flies."
+   },
+   "lat": 30.005677,
+   "lng": 31.288701,
+   "district_id": "mokattam",
+   "photo": "assets/demo/waste-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-20T23:34:00Z",
+   "updated_at": "2026-10-30T03:34:00Z",
+   "resolved_at": "2026-10-30T03:34:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.71,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Sanitation Unit B",
+   "anonymous": true,
+   "reporter": "Omar S.",
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-10-20T23:34:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-21T15:34:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-21T17:34:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit B."
+    },
+    {
+     "at": "2026-10-25T17:34:00Z",
+     "status": "in_progress",
+     "by": "Sanitation Unit B",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-30T03:34:00Z",
+     "status": "resolved",
+     "by": "Sanitation Unit B",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1061",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 30.039179,
+   "lng": 31.211974,
+   "district_id": "dokki",
+   "photo": "assets/demo/waste-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-19T21:54:00Z",
+   "updated_at": "2026-10-27T17:54:00Z",
+   "resolved_at": "2026-10-27T17:54:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.69,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Cleaning contractor — Zone 4",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 18,
+   "history": [
+    {
+     "at": "2026-10-19T21:54:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-20T02:54:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-22T09:54:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Cleaning contractor — Zone 4."
+    },
+    {
+     "at": "2026-10-23T14:54:00Z",
+     "status": "in_progress",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-27T17:54:00Z",
+     "status": "resolved",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1169",
+   "category": "road_damage",
+   "description": {
+    "ar": "الأسفلت متشقق وطالع منه حجارة في نهاية الشارع، والمشكلة بتزيد بعد كل مطر.",
+    "en": "The asphalt is cracked with loose stones at the end of the street. It gets worse after every rain."
+   },
+   "lat": 30.054992,
+   "lng": 31.368309,
+   "district_id": "nasr_city",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "in_progress",
+   "created_at": "2026-10-17T04:48:00Z",
+   "updated_at": "2026-10-21T16:48:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.96,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Paving unit B",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 0,
+   "history": [
+    {
+     "at": "2026-10-17T04:48:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-18T11:48:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-18T19:48:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Paving unit B."
+    },
+    {
+     "at": "2026-10-21T16:48:00Z",
+     "status": "in_progress",
+     "by": "Paving unit B",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1285",
+   "category": "accessibility",
+   "description": {
+    "ar": "أعمدة وأكشاك واخدة الرصيف كله، والمشاة بينزلوا على الطريق لأن مفيش مساحة للعبور.",
+    "en": "Poles and kiosks take up the whole pavement, so pedestrians step into the road to pass."
+   },
+   "lat": 30.013434,
+   "lng": 31.211274,
+   "district_id": "giza",
+   "photo": "assets/demo/accessibility-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-16T21:51:00Z",
+   "updated_at": "2026-10-22T19:51:00Z",
+   "resolved_at": "2026-10-22T19:51:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.79,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Pavement unit A",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 24,
+   "history": [
+    {
+     "at": "2026-10-16T21:51:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-18T04:51:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-20T10:51:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Pavement unit A."
+    },
+    {
+     "at": "2026-10-22T06:51:00Z",
+     "status": "in_progress",
+     "by": "Pavement unit A",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-22T19:51:00Z",
+     "status": "resolved",
+     "by": "Pavement unit A",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1182",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.008772,
+   "lng": 31.292937,
+   "district_id": "mokattam",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-10-11T01:12:00Z",
+   "updated_at": "2026-10-12T12:12:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.91,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 17,
+   "history": [
+    {
+     "at": "2026-10-11T01:12:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-12T12:12:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1031",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.0763,
+   "lng": 31.244214,
+   "district_id": "rod_el_farag",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-10-09T14:08:00Z",
+   "updated_at": "2026-10-10T11:08:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.86,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 10,
+   "history": [
+    {
+     "at": "2026-10-09T14:08:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-10T11:08:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1260",
+   "category": "accessibility",
+   "description": {
+    "ar": "أعمدة وأكشاك واخدة الرصيف كله، والمشاة بينزلوا على الطريق لأن مفيش مساحة للعبور.",
+    "en": "Poles and kiosks take up the whole pavement, so pedestrians step into the road to pass."
+   },
+   "lat": 29.964671,
+   "lng": 31.255538,
+   "district_id": "maadi",
+   "photo": "assets/demo/accessibility-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-09T03:43:00Z",
+   "updated_at": "2026-10-20T14:43:00Z",
+   "resolved_at": "2026-10-20T14:43:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.67,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Accessibility works",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 17,
+   "history": [
+    {
+     "at": "2026-10-09T03:43:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-10T14:43:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-13T02:43:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Accessibility works."
+    },
+    {
+     "at": "2026-10-16T08:43:00Z",
+     "status": "in_progress",
+     "by": "Accessibility works",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-20T14:43:00Z",
+     "status": "resolved",
+     "by": "Accessibility works",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1055",
+   "category": "waste",
+   "description": {
+    "ar": "القمامة متراكمة على ناصية الشارع من أكتر من أسبوع، والريحة قوية والمكان بقى بيجذب القطط والذباب.",
+    "en": "Waste has been piling up on the street corner for over a week. The smell is strong and it is attracting cats and flies."
+   },
+   "lat": 30.074434,
+   "lng": 31.277533,
+   "district_id": "abbassia",
+   "photo": "assets/demo/waste-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-05T23:19:00Z",
+   "updated_at": "2026-10-11T07:19:00Z",
+   "resolved_at": "2026-10-11T07:19:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.93,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Sanitation Unit B",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-10-05T23:19:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-06T08:19:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-06T18:19:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit B."
+    },
+    {
+     "at": "2026-10-06T22:19:00Z",
+     "status": "in_progress",
+     "by": "Sanitation Unit B",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-11T07:19:00Z",
+     "status": "resolved",
+     "by": "Sanitation Unit B",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1138",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 30.01025,
+   "lng": 31.205604,
+   "district_id": "giza",
+   "photo": "assets/demo/waste-2.jpg",
+   "status": "in_progress",
+   "created_at": "2026-10-05T03:10:00Z",
+   "updated_at": "2026-10-11T06:10:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.75,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Cleaning contractor — Zone 4",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-10-05T03:10:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-06T17:10:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-08T20:10:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Cleaning contractor — Zone 4."
+    },
+    {
+     "at": "2026-10-11T06:10:00Z",
+     "status": "in_progress",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1282",
+   "category": "water_leakage",
+   "description": {
+    "ar": "ماسورة مكسورة تحت الرصيف والمياه بتسيل على الطريق بشكل مستمر من يومين، والشارع بقى زحلقة.",
+    "en": "A broken pipe under the pavement has been leaking steadily onto the road for two days and the street is now slippery."
+   },
+   "lat": 30.041728,
+   "lng": 31.232524,
+   "district_id": "downtown",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-10-03T06:23:00Z",
+   "updated_at": "2026-10-10T16:23:00Z",
+   "resolved_at": "2026-10-10T16:23:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.69,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": "Youssef K.",
+   "confirmations": 8,
+   "history": [
+    {
+     "at": "2026-10-03T06:23:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-04T14:23:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-06T08:23:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-10-08T16:23:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-10T16:23:00Z",
+     "status": "resolved",
+     "by": "Water Authority — Zone 2",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1188",
+   "category": "lighting",
+   "description": {
+    "ar": "عمود الإنارة مطفأ من أسبوعين والشارع كله ضلمة بالليل، والنسوان مش قادرة تمشي فيه لوحدها.",
+    "en": "The street light has been out for two weeks and the whole street is dark at night; residents avoid walking it alone."
+   },
+   "lat": 30.021988,
+   "lng": 31.229936,
+   "district_id": "manial",
+   "photo": "assets/demo/lighting-2.jpg",
+   "status": "assigned",
+   "created_at": "2026-10-01T20:11:00Z",
+   "updated_at": "2026-10-03T21:11:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.66,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 1",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 15,
+   "history": [
+    {
+     "at": "2026-10-01T20:11:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-02T00:11:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-03T21:11:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 1."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1278",
+   "category": "accessibility",
+   "description": {
+    "ar": "أعمدة وأكشاك واخدة الرصيف كله، والمشاة بينزلوا على الطريق لأن مفيش مساحة للعبور.",
+    "en": "Poles and kiosks take up the whole pavement, so pedestrians step into the road to pass."
+   },
+   "lat": 30.106364,
+   "lng": 31.242554,
+   "district_id": "shubra",
+   "photo": "assets/demo/accessibility-3.jpg",
+   "status": "under_review",
+   "created_at": "2026-09-30T19:35:00Z",
+   "updated_at": "2026-10-02T09:35:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.67,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 16,
+   "history": [
+    {
+     "at": "2026-09-30T19:35:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-10-02T09:35:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1017",
+   "category": "accessibility",
+   "description": {
+    "ar": "مفيش منحدر عند مدخل المحطة، والسلم عالي والدرج مش آمن لكبار السن.",
+    "en": "There is no ramp at the station entrance; the step is high and the stairs are unsafe for older people."
+   },
+   "lat": 30.034688,
+   "lng": 31.212408,
+   "district_id": "dokki",
+   "photo": "assets/demo/accessibility-2.jpg",
+   "status": "rejected",
+   "created_at": "2026-09-30T08:18:00Z",
+   "updated_at": "2026-10-01T20:18:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.66,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 24,
+   "history": [
+    {
+     "at": "2026-09-30T08:18:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-30T09:18:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-10-01T02:18:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Pavement unit A."
+    },
+    {
+     "at": "2026-10-01T20:18:00Z",
+     "status": "rejected",
+     "by": "Reviewer",
+     "note": "Duplicate of an existing report in the same street."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1123",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.05024,
+   "lng": 31.204289,
+   "district_id": "agouza",
+   "photo": "assets/demo/water_leakage-1.jpg",
+   "status": "assigned",
+   "created_at": "2026-09-28T21:44:00Z",
+   "updated_at": "2026-09-30T01:44:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.86,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water emergency crew 1",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 7,
+   "history": [
+    {
+     "at": "2026-09-28T21:44:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-29T18:44:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-30T01:44:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water emergency crew 1."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1161",
+   "category": "road_damage",
+   "description": {
+    "ar": "الأسفلت متشقق وطالع منه حجارة في نهاية الشارع، والمشكلة بتزيد بعد كل مطر.",
+    "en": "The asphalt is cracked with loose stones at the end of the street. It gets worse after every rain."
+   },
+   "lat": 30.011299,
+   "lng": 31.188212,
+   "district_id": "faisal",
+   "photo": "assets/demo/road_damage-1.jpg",
+   "status": "submitted",
+   "created_at": "2026-09-26T18:49:00Z",
+   "updated_at": "2026-09-26T18:49:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.64,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": false,
+   "reporter": "Salma R.",
+   "confirmations": 23,
+   "history": [
+    {
+     "at": "2026-09-26T18:49:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1197",
+   "category": "accessibility",
+   "description": {
+    "ar": "أعمدة وأكشاك واخدة الرصيف كله، والمشاة بينزلوا على الطريق لأن مفيش مساحة للعبور.",
+    "en": "Poles and kiosks take up the whole pavement, so pedestrians step into the road to pass."
+   },
+   "lat": 30.026119,
+   "lng": 31.468353,
+   "district_id": "new_cairo",
+   "photo": "assets/demo/accessibility-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-09-25T22:26:00Z",
+   "updated_at": "2026-10-03T20:26:00Z",
+   "resolved_at": "2026-10-03T20:26:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.75,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Accessibility works",
+   "anonymous": true,
+   "reporter": "Omar S.",
+   "confirmations": 24,
+   "history": [
+    {
+     "at": "2026-09-25T22:26:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-26T02:26:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-28T02:26:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Accessibility works."
+    },
+    {
+     "at": "2026-09-30T00:26:00Z",
+     "status": "in_progress",
+     "by": "Accessibility works",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-03T20:26:00Z",
+     "status": "resolved",
+     "by": "Accessibility works",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1033",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 30.035941,
+   "lng": 31.209771,
+   "district_id": "dokki",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-09-24T19:34:00Z",
+   "updated_at": "2026-10-01T13:34:00Z",
+   "resolved_at": "2026-10-01T13:34:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.68,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": "Nour H.",
+   "confirmations": 18,
+   "history": [
+    {
+     "at": "2026-09-24T19:34:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-25T03:34:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-26T01:34:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-09-27T02:34:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-10-01T13:34:00Z",
+     "status": "resolved",
+     "by": "Water Authority — Zone 2",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1203",
+   "category": "water_leakage",
+   "description": {
+    "ar": "تسريب مياه كبير من تحت الأرض بيغرق نص الشارع، والمياه واصلة لمدخل الجراج.",
+    "en": "A large underground leak is flooding half the street and the water is reaching the garage entrance."
+   },
+   "lat": 29.962029,
+   "lng": 31.255144,
+   "district_id": "maadi",
+   "photo": "assets/demo/water_leakage-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-09-24T03:15:00Z",
+   "updated_at": "2026-09-27T04:15:00Z",
+   "resolved_at": "2026-09-27T04:15:00Z",
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.84,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water emergency crew 1",
+   "anonymous": true,
+   "reporter": "Nour H.",
+   "confirmations": 17,
+   "history": [
+    {
+     "at": "2026-09-24T03:15:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-24T16:15:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-25T11:15:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water emergency crew 1."
+    },
+    {
+     "at": "2026-09-27T01:15:00Z",
+     "status": "in_progress",
+     "by": "Water emergency crew 1",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-27T04:15:00Z",
+     "status": "resolved",
+     "by": "Water emergency crew 1",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1172",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.057595,
+   "lng": 31.201296,
+   "district_id": "mohandessin",
+   "photo": "assets/demo/road_damage-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-09-22T02:32:00Z",
+   "updated_at": "2026-09-22T22:32:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.87,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-09-22T02:32:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-22T22:32:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1117",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 30.10371,
+   "lng": 31.244919,
+   "district_id": "shubra",
+   "photo": "assets/demo/waste-1.jpg",
+   "status": "resolved",
+   "created_at": "2026-09-20T08:48:00Z",
+   "updated_at": "2026-09-27T02:48:00Z",
+   "resolved_at": "2026-09-27T02:48:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.86,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Cleaning contractor — Zone 4",
+   "anonymous": true,
+   "reporter": "Salma R.",
+   "confirmations": 24,
+   "history": [
+    {
+     "at": "2026-09-20T08:48:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-20T20:48:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-21T18:48:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Cleaning contractor — Zone 4."
+    },
+    {
+     "at": "2026-09-25T08:48:00Z",
+     "status": "in_progress",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-27T02:48:00Z",
+     "status": "resolved",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1291",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.007271,
+   "lng": 31.287258,
+   "district_id": "mokattam",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-09-17T16:27:00Z",
+   "updated_at": "2026-09-17T16:27:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.62,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 8,
+   "history": [
+    {
+     "at": "2026-09-17T16:27:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1019"
+  },
+  {
+   "id": "HAY-1019",
+   "category": "road_damage",
+   "description": {
+    "ar": "الرصيف اللي جنب المدرسة واطي والطريق تحته فاضي، أي عربية تقيلة بتكسر الطبقة تاني.",
+    "en": "The road surface next to the school has sunk; heavy vehicles keep breaking the layer open again."
+   },
+   "lat": 30.006306,
+   "lng": 31.287009,
+   "district_id": "mokattam",
+   "photo": "assets/demo/road_damage-2.jpg",
+   "status": "assigned",
+   "created_at": "2026-09-15T12:27:00Z",
+   "updated_at": "2026-09-17T15:27:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.58,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Paving unit B",
+   "anonymous": true,
+   "reporter": "Mariam A.",
+   "confirmations": 21,
+   "history": [
+    {
+     "at": "2026-09-15T12:27:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-17T03:27:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-17T15:27:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Paving unit B."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1131",
+   "category": "accessibility",
+   "description": {
+    "ar": "مفيش منحدر عند مدخل المحطة، والسلم عالي والدرج مش آمن لكبار السن.",
+    "en": "There is no ramp at the station entrance; the step is high and the stairs are unsafe for older people."
+   },
+   "lat": 30.01885,
+   "lng": 31.232183,
+   "district_id": "manial",
+   "photo": "assets/demo/accessibility-3.jpg",
+   "status": "in_progress",
+   "created_at": "2026-09-10T09:12:00Z",
+   "updated_at": "2026-09-14T20:12:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.68,
+    "predicted": "accessibility",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Accessibility works",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 2,
+   "history": [
+    {
+     "at": "2026-09-10T09:12:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-11T20:12:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-13T03:12:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Accessibility works."
+    },
+    {
+     "at": "2026-09-14T20:12:00Z",
+     "status": "in_progress",
+     "by": "Accessibility works",
+     "note": "Field work started."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1242",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 29.959607,
+   "lng": 31.256472,
+   "district_id": "maadi",
+   "photo": "assets/demo/waste-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-09-10T02:12:00Z",
+   "updated_at": "2026-09-17T05:12:00Z",
+   "resolved_at": "2026-09-17T05:12:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.59,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Sanitation Unit B",
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 12,
+   "history": [
+    {
+     "at": "2026-09-10T02:12:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-10T22:12:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-11T18:12:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit B."
+    },
+    {
+     "at": "2026-09-15T17:12:00Z",
+     "status": "in_progress",
+     "by": "Sanitation Unit B",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-17T05:12:00Z",
+     "status": "resolved",
+     "by": "Sanitation Unit B",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1292",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 30.107354,
+   "lng": 31.245262,
+   "district_id": "shubra",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-09-09T12:22:00Z",
+   "updated_at": "2026-09-09T12:22:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.7,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-09-09T12:22:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1022"
+  },
+  {
+   "id": "HAY-1293",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 30.107994,
+   "lng": 31.245383,
+   "district_id": "shubra",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-09-09T04:22:00Z",
+   "updated_at": "2026-09-09T04:22:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.83,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 3,
+   "history": [
+    {
+     "at": "2026-09-09T04:22:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ],
+   "possible_duplicate_of": "HAY-1022"
+  },
+  {
+   "id": "HAY-1022",
+   "category": "lighting",
+   "description": {
+    "ar": "تلات أعمدة نور في نفس الشارع مش شغالة، والكابل ظاهر من العمود ومكشوف.",
+    "en": "Three lamps on the same street are out and an exposed cable is hanging from the pole."
+   },
+   "lat": 30.107749,
+   "lng": 31.245942,
+   "district_id": "shubra",
+   "photo": "assets/demo/lighting-1.jpg",
+   "status": "under_review",
+   "created_at": "2026-09-08T01:22:00Z",
+   "updated_at": "2026-09-09T11:22:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.82,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 5,
+   "history": [
+    {
+     "at": "2026-09-08T01:22:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-09T11:22:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1266",
+   "category": "water_leakage",
+   "description": {
+    "ar": "مياه بتطلع من البلاعات في الشارع الرئيسي، والضغط عالي لدرجة إن الأسفلت بقى غرقان.",
+    "en": "Water is coming up from the drains on the main street; the pressure is high enough to flood the asphalt."
+   },
+   "lat": 29.960475,
+   "lng": 31.256272,
+   "district_id": "maadi",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-09-05T19:07:00Z",
+   "updated_at": "2026-09-12T15:07:00Z",
+   "resolved_at": "2026-09-12T15:07:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.67,
+    "predicted": "water_leakage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Water Authority — Zone 2",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 12,
+   "history": [
+    {
+     "at": "2026-09-05T19:07:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-07T09:07:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-08T21:07:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Water Authority — Zone 2."
+    },
+    {
+     "at": "2026-09-11T08:07:00Z",
+     "status": "in_progress",
+     "by": "Water Authority — Zone 2",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-12T15:07:00Z",
+     "status": "resolved",
+     "by": "Water Authority — Zone 2",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1046",
+   "category": "road_damage",
+   "description": {
+    "ar": "حفرة عميقة في منتصف الطريق بعد الإشارة، بتسبب تعطيل للعربيات في وقت الذروة والعجل بيدخل فيها.",
+    "en": "A deep pothole in the middle of the road past the traffic light. Cars swerve around it at rush hour and wheels drop into it."
+   },
+   "lat": 30.042247,
+   "lng": 31.209313,
+   "district_id": "dokki",
+   "photo": "assets/demo/road_damage-1.jpg",
+   "status": "rejected",
+   "created_at": "2026-09-04T22:48:00Z",
+   "updated_at": "2026-09-08T13:48:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.96,
+    "predicted": "road_damage",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": "Omar S.",
+   "confirmations": 22,
+   "history": [
+    {
+     "at": "2026-09-04T22:48:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-05T20:48:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-07T11:48:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Roads crew 3."
+    },
+    {
+     "at": "2026-09-08T13:48:00Z",
+     "status": "rejected",
+     "by": "Reviewer",
+     "note": "Duplicate of an existing report in the same street."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1085",
+   "category": "lighting",
+   "description": {
+    "ar": "عمود الإنارة مطفأ من أسبوعين والشارع كله ضلمة بالليل، والنسوان مش قادرة تمشي فيه لوحدها.",
+    "en": "The street light has been out for two weeks and the whole street is dark at night; residents avoid walking it alone."
+   },
+   "lat": 30.054716,
+   "lng": 31.197451,
+   "district_id": "mohandessin",
+   "photo": "assets/demo/lighting-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-09-02T05:59:00Z",
+   "updated_at": "2026-09-08T20:59:00Z",
+   "resolved_at": "2026-09-08T20:59:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.64,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 5",
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 6,
+   "history": [
+    {
+     "at": "2026-09-02T05:59:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-03T00:59:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-03T20:59:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 5."
+    },
+    {
+     "at": "2026-09-05T00:59:00Z",
+     "status": "in_progress",
+     "by": "Lighting team 5",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-08T20:59:00Z",
+     "status": "resolved",
+     "by": "Lighting team 5",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1209",
+   "category": "lighting",
+   "description": {
+    "ar": "عمود الإنارة مطفأ من أسبوعين والشارع كله ضلمة بالليل، والنسوان مش قادرة تمشي فيه لوحدها.",
+    "en": "The street light has been out for two weeks and the whole street is dark at night; residents avoid walking it alone."
+   },
+   "lat": 30.02599,
+   "lng": 31.46849,
+   "district_id": "new_cairo",
+   "photo": "assets/demo/lighting-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-08-31T08:01:00Z",
+   "updated_at": "2026-09-07T18:01:00Z",
+   "resolved_at": "2026-09-07T18:01:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.84,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 1",
+   "anonymous": false,
+   "reporter": null,
+   "confirmations": 9,
+   "history": [
+    {
+     "at": "2026-08-31T08:01:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-09-01T09:01:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-09-02T00:01:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 1."
+    },
+    {
+     "at": "2026-09-03T14:01:00Z",
+     "status": "in_progress",
+     "by": "Lighting team 1",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-07T18:01:00Z",
+     "status": "resolved",
+     "by": "Lighting team 1",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1196",
+   "category": "lighting",
+   "description": {
+    "ar": "نور العمود بيقطع ويشتغل طول الليل وبيصدر صوت طقطقة، فيه خطر من الكابل.",
+    "en": "The lamp flickers all night with a crackling sound; the cable looks unsafe."
+   },
+   "lat": 30.015508,
+   "lng": 31.205347,
+   "district_id": "giza",
+   "photo": "assets/demo/lighting-3.jpg",
+   "status": "resolved",
+   "created_at": "2026-08-31T03:38:00Z",
+   "updated_at": "2026-09-04T20:38:00Z",
+   "resolved_at": "2026-09-04T20:38:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.9,
+    "predicted": "lighting",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Lighting team 5",
+   "anonymous": false,
+   "reporter": "Mariam A.",
+   "confirmations": 4,
+   "history": [
+    {
+     "at": "2026-08-31T03:38:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-08-31T09:38:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-08-31T15:38:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Lighting team 5."
+    },
+    {
+     "at": "2026-09-03T12:38:00Z",
+     "status": "in_progress",
+     "by": "Lighting team 5",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-04T20:38:00Z",
+     "status": "resolved",
+     "by": "Lighting team 5",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1255",
+   "category": "waste",
+   "description": {
+    "ar": "صندوق الزبالة ممتلئ وبيصب على الأرض، والمكان بيتحول لمقلب صغير كل يومين.",
+    "en": "The bin is full and overflowing onto the pavement; it turns into a small dump every couple of days."
+   },
+   "lat": 30.060753,
+   "lng": 31.219775,
+   "district_id": "zamalek",
+   "photo": "assets/demo/waste-3.jpg",
+   "status": "rejected",
+   "created_at": "2026-08-29T08:02:00Z",
+   "updated_at": "2026-09-01T14:02:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "deep",
+    "confidence": 0.59,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": "Nour H.",
+   "confirmations": 7,
+   "history": [
+    {
+     "at": "2026-08-29T08:02:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-08-29T17:02:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-08-31T15:02:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Sanitation Unit B."
+    },
+    {
+     "at": "2026-09-01T14:02:00Z",
+     "status": "rejected",
+     "by": "Reviewer",
+     "note": "Outside the platform's scope."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1231",
+   "category": "water_leakage",
+   "description": {
+    "ar": "تسريب مياه كبير من تحت الأرض بيغرق نص الشارع، والمياه واصلة لمدخل الجراج.",
+    "en": "A large underground leak is flooding half the street and the water is reaching the garage entrance."
+   },
+   "lat": 30.009102,
+   "lng": 31.183523,
+   "district_id": "faisal",
+   "photo": "assets/demo/water_leakage-2.jpg",
+   "status": "under_review",
+   "created_at": "2026-08-27T18:32:00Z",
+   "updated_at": "2026-08-27T20:32:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.89,
+    "predicted": "water_leakage",
+    "corrected": true,
+    "corrected_to": "road_damage"
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 18,
+   "history": [
+    {
+     "at": "2026-08-27T18:32:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-08-27T20:32:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1082",
+   "category": "waste",
+   "description": {
+    "ar": "القمامة متراكمة على ناصية الشارع من أكتر من أسبوع، والريحة قوية والمكان بقى بيجذب القطط والذباب.",
+    "en": "Waste has been piling up on the street corner for over a week. The smell is strong and it is attracting cats and flies."
+   },
+   "lat": 29.839814,
+   "lng": 31.300902,
+   "district_id": "helwan",
+   "photo": "assets/demo/waste-3.jpg",
+   "status": "submitted",
+   "created_at": "2026-08-27T02:44:00Z",
+   "updated_at": "2026-08-27T02:44:00Z",
+   "resolved_at": null,
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.63,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": null,
+   "anonymous": true,
+   "reporter": null,
+   "confirmations": 24,
+   "history": [
+    {
+     "at": "2026-08-27T02:44:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    }
+   ]
+  },
+  {
+   "id": "HAY-1056",
+   "category": "waste",
+   "description": {
+    "ar": "مخلفات بناء ملقاة على جانب الطريق من غير أي تغطية، والرمل بيتطاير على العربيات.",
+    "en": "Construction debris dumped at the roadside with no cover; sand blows onto passing cars."
+   },
+   "lat": 30.010021,
+   "lng": 31.291123,
+   "district_id": "mokattam",
+   "photo": "assets/demo/waste-2.jpg",
+   "status": "resolved",
+   "created_at": "2026-08-26T05:23:00Z",
+   "updated_at": "2026-09-03T17:23:00Z",
+   "resolved_at": "2026-09-03T17:23:00Z",
+   "ai": {
+    "engine": "lite",
+    "confidence": 0.59,
+    "predicted": "waste",
+    "corrected": false,
+    "corrected_to": null
+   },
+   "assigned_to": "Cleaning contractor — Zone 4",
+   "anonymous": true,
+   "reporter": "Nour H.",
+   "confirmations": 9,
+   "history": [
+    {
+     "at": "2026-08-26T05:23:00Z",
+     "status": "submitted",
+     "by": "Citizen",
+     "note": "Report submitted."
+    },
+    {
+     "at": "2026-08-27T15:23:00Z",
+     "status": "under_review",
+     "by": "Reviewer",
+     "note": "Received and triaged."
+    },
+    {
+     "at": "2026-08-27T20:23:00Z",
+     "status": "assigned",
+     "by": "Org admin",
+     "note": "Assigned to Cleaning contractor — Zone 4."
+    },
+    {
+     "at": "2026-08-29T20:23:00Z",
+     "status": "in_progress",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Field work started."
+    },
+    {
+     "at": "2026-09-03T17:23:00Z",
+     "status": "resolved",
+     "by": "Cleaning contractor — Zone 4",
+     "note": "Work completed and verified on site."
+    }
+   ]
+  }
+ ]
+}

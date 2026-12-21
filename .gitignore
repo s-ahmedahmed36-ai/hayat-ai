@@ -1,0 +1,5 @@
+lab/candidates/
+lab/contact-sheet.jpg
+__pycache__/
+.DS_Store
+node_modules/

@@ -1,0 +1,12 @@
+{
+  "name": "hayat-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HAYAT AI — civic issue reporting with in-browser vision, priority scoring and a live map.",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "seed": "python3 tools/make_seed.py",
+    "eval": "node tools/eval-vision.mjs"
+  }
+}
