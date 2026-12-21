@@ -1,10 +1,11 @@
 // Operations centre: triage, assign, close. Every action lands in the audit log.
-import { el, esc, toast, sparkline } from "../util.js?v=202612211710";
-import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612211710";
-import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612211710";
-import { priority, LEVEL_COLOR } from "../priority.js?v=202612211710";
-import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612211710";
-import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612211710";
+import { el, esc, toast, sparkline } from "../util.js?v=202612220105";
+import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612220105";
+import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612220105";
+import { priority, LEVEL_COLOR } from "../priority.js?v=202612220105";
+import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612220105";
+import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612220105";
+import { activeRole, can, isBackend, setDemoRole, ROLES } from "../auth.js?v=202612220105";
 
 const TEAMS = {
   road_damage: ["Roads crew 3", "Roads crew 7", "Paving unit B"],
@@ -14,9 +15,9 @@ const TEAMS = {
   accessibility: ["Accessibility works", "Pavement unit A"],
 };
 
-let role = "org_admin";
 
 export function renderOps(root, state, go, params) {
+  const role = activeRole();
   const all = reports();
   const act = active(all);
   const counts = statusCounts(all);
@@ -45,12 +46,12 @@ export function renderOps(root, state, go, params) {
       </div>
       <div class="row" style="gap:10px">
         <span class="pill" style="background:rgba(255,255,255,.07);color:#cfdbe8;border-color:rgba(255,255,255,.1)">
-          ${esc(t("ops.role"))}: ${role === "reviewer" ? "Reviewer" : role === "field" ? "Field team" : "Org admin"}</span>
-        <div class="tabs ink" id="roles">
+          ${esc(t("ops.role"))}: ${(ROLES[role] || ROLES.citizen).label}${isBackend() ? "" : " (demo)"}</span>
+        ${isBackend() ? "" : `<div class="tabs ink" id="roles">
           <button data-role="reviewer" class="${role === "reviewer" ? "on" : ""}">Reviewer</button>
           <button data-role="field" class="${role === "field" ? "on" : ""}">Field</button>
           <button data-role="org_admin" class="${role === "org_admin" ? "on" : ""}">Admin</button>
-        </div>
+        </div>`}
       </div>
     </div>
 
@@ -133,14 +134,14 @@ export function renderOps(root, state, go, params) {
               <td class="hide-sm ink-text-2">${areaName(r)}</td>
               <td>${priBadge(p.level, p.score)}${slaState(r) === "overdue" ? ` <span class="badge" style="background:rgba(210,59,71,.16);color:#ff9b9b">${esc(t("ops.overdue"))}</span>` : ""}</td>
               <td class="hide-sm ink-muted tiny">${esc(relTime(r.created_at))}</td>
-              <td><select data-action="status" data-id="${esc(r.id)}">
+              <td>${can("canTriage") ? `<select data-action="status" data-id="${esc(r.id)}">
                 ${["submitted", "under_review", "assigned", "in_progress", "resolved", "rejected"].map((s) =>
                   `<option value="${s}" ${s === r.status ? "selected" : ""}>${statusLabel(s)}</option>`).join("")}
-              </select></td>
-              <td><select data-action="assign" data-id="${esc(r.id)}">
+              </select>` : `<span class="ink-muted small">${statusLabel(r.status)}</span>`}</td>
+              <td>${can("canAssign") ? `<select data-action="assign" data-id="${esc(r.id)}">
                 <option value="">—</option>
                 ${(TEAMS[r.category] || []).map((tm) => `<option value="${esc(tm)}" ${tm === r.assigned_to ? "selected" : ""}>${esc(tm)}</option>`).join("")}
-              </select></td>
+              </select>` : `<span class="ink-muted small">${esc(r.assigned_to || "—")}</span>`}</td>
             </tr>`).join("")}
           </tbody>
         </table>
@@ -149,7 +150,7 @@ export function renderOps(root, state, go, params) {
   </div></div>`;
 
   root.querySelectorAll("[data-role]").forEach((b) => b.addEventListener("click", () => {
-    role = b.dataset.role;
+    setDemoRole(b.dataset.role);
     renderOps(root, state, go, params);
   }));
 

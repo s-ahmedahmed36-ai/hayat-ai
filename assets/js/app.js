@@ -1,14 +1,15 @@
 // App shell: routing, navigation, language switch, footer, assistant.
-import { el, esc, toast } from "./util.js?v=202612211710";
-import { t, initLang, getLang, setLang, onLangChange, fmtNum } from "./i18n.js?v=202612211710";
-import { init, reports, reset, districts } from "./store.js?v=202612211710";
-import { renderLanding } from "./views/landing.js?v=202612211710";
-import { renderReport } from "./views/report.js?v=202612211710";
-import { renderMap } from "./views/mapview.js?v=202612211710";
-import { renderOps } from "./views/ops.js?v=202612211710";
-import { renderInsights } from "./views/insights.js?v=202612211710";
-import { renderAbout } from "./views/about.js?v=202612211710";
-import { mountAssistant } from "./assistant.js?v=202612211710";
+import { el, esc, toast } from "./util.js?v=202612220105";
+import { t, initLang, getLang, setLang, onLangChange, fmtNum } from "./i18n.js?v=202612220105";
+import { init, reports, reset, districts } from "./store.js?v=202612220105";
+import { renderLanding } from "./views/landing.js?v=202612220105";
+import { renderReport } from "./views/report.js?v=202612220105";
+import { renderMap } from "./views/mapview.js?v=202612220105";
+import { renderOps } from "./views/ops.js?v=202612220105";
+import { renderInsights } from "./views/insights.js?v=202612220105";
+import { renderAbout } from "./views/about.js?v=202612220105";
+import { mountAssistant } from "./assistant.js?v=202612220105";
+import { refreshSession, statusPill } from "./auth.js?v=202612220105";
 
 const NAV = [
   ["/", "nav.home"],
@@ -52,6 +53,7 @@ function shell() {
           ${NAV.map(([href, key]) => `<a href="#${href}" data-path="${href}">${esc(t(key))}</a>`).join("")}
         </nav>
         <div class="topbar-actions">
+          <span id="status-slot"></span>
           <div class="lang-toggle" id="lang">
             <button data-lang="en" class="${getLang() === "en" ? "on" : ""}">EN</button>
             <button data-lang="ar" class="${getLang() === "ar" ? "on" : ""}">ع</button>
@@ -100,6 +102,8 @@ function shell() {
       ${NAV.slice(0, 5).map(([href, key]) => `<a href="#${href}" data-path="${href}">${esc(t(key))}</a>`).join("")}
     </nav>`;
 
+  const slot = app.querySelector("#status-slot");
+  if (slot) slot.replaceWith(statusPill());
   app.querySelectorAll("#lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
   app.querySelector("#reset-demo").addEventListener("click", async (e) => {
     e.preventDefault();
@@ -140,6 +144,7 @@ export function go(hash, replace) {
 async function boot() {
   initLang();
   await init();
+  await refreshSession();
   window.__hayatDistricts = districts();
   shell();
   current = parseHash();
