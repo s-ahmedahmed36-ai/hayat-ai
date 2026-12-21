@@ -1,12 +1,12 @@
 // Insights: duplicates, hotspots, anomalies, response time, and the time-lapse map.
-import { el, esc, toast } from "../util.js?v=202612220105";
-import { t, getLang, fmtDate, fmtNum } from "../i18n.js?v=202612220105";
-import { reports, districts, merge, byId } from "../store.js?v=202612220105";
-import { priority, LEVEL_COLOR } from "../priority.js?v=202612220105";
-import { duplicateClusters } from "../dedupe.js?v=202612220105";
-import { hotspots, weekly, anomalies, responseHours, median, byDistrict, byHour, active, byCategory } from "../insights.js?v=202612220105";
-import { makeMap, drawPins } from "../mapkit.js?v=202612220105";
-import { CAT_COLORS, catLabel, priBadge, statusChip } from "../components.js?v=202612220105";
+import { el, esc, toast } from "../util.js?v=202612212304";
+import { t, getLang, fmtDate, fmtNum } from "../i18n.js?v=202612212304";
+import { reports, districts, merge, byId } from "../store.js?v=202612212304";
+import { priority, LEVEL_COLOR } from "../priority.js?v=202612212304";
+import { duplicateClusters } from "../dedupe.js?v=202612212304";
+import { hotspots, weekly, anomalies, responseHours, median, byDistrict, byHour, active, byCategory } from "../insights.js?v=202612212304";
+import { makeMap, drawPins } from "../mapkit.js?v=202612212304";
+import { CAT_COLORS, catLabel, priBadge, statusChip } from "../components.js?v=202612212304";
 
 export function renderInsights(root, state, go, params) {
   const all = reports();
@@ -98,10 +98,10 @@ export function renderInsights(root, state, go, params) {
     </div>
   </div>`;
 
-  root.querySelectorAll("[data-merge]").forEach((b) => b.addEventListener("click", () => {
+  root.querySelectorAll("[data-merge]").forEach((b) => b.addEventListener("click", async () => {
     const parent = b.dataset.merge;
     const kids = JSON.parse(b.dataset.kids || "[]");
-    kids.forEach((k) => merge(k, parent));
+    for (const k of kids) await merge(k, parent);
     toast(`${kids.length} ${t("ins.merged")} → ${parent}`);
     renderInsights(root, state, go, params);
   }));

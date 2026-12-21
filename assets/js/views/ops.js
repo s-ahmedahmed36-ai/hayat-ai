@@ -1,11 +1,11 @@
 // Operations centre: triage, assign, close. Every action lands in the audit log.
-import { el, esc, toast, sparkline } from "../util.js?v=202612220105";
-import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612220105";
-import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612220105";
-import { priority, LEVEL_COLOR } from "../priority.js?v=202612220105";
-import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612220105";
-import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612220105";
-import { activeRole, can, isBackend, setDemoRole, ROLES } from "../auth.js?v=202612220105";
+import { el, esc, toast, sparkline } from "../util.js?v=202612212304";
+import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612212304";
+import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612212304";
+import { priority, LEVEL_COLOR } from "../priority.js?v=202612212304";
+import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612212304";
+import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612212304";
+import { activeRole, can, isBackend, setDemoRole, ROLES } from "../auth.js?v=202612212304";
 
 const TEAMS = {
   road_damage: ["Roads crew 3", "Roads crew 7", "Paving unit B"],
@@ -154,18 +154,18 @@ export function renderOps(root, state, go, params) {
     renderOps(root, state, go, params);
   }));
 
-  root.querySelectorAll('select[data-action="status"]').forEach((sel) => sel.addEventListener("change", () => {
+  root.querySelectorAll('select[data-action="status"]').forEach((sel) => sel.addEventListener("change", async () => {
     const id = sel.dataset.id;
-    updateStatus(id, sel.value, role === "field" ? "Field team" : role === "reviewer" ? "Reviewer" : "Org admin", `Status set to ${sel.value}.`);
+    await updateStatus(id, sel.value, role === "field" ? "Field team" : role === "reviewer" ? "Reviewer" : "Org admin", `Status set to ${sel.value}.`);
     toast(`${id} → ${statusLabel(sel.value)}`);
     renderOps(root, state, go, params);
   }));
-  root.querySelectorAll('select[data-action="assign"]').forEach((sel) => sel.addEventListener("change", () => {
+  root.querySelectorAll('select[data-action="assign"]').forEach((sel) => sel.addEventListener("change", async () => {
     const id = sel.dataset.id;
     if (!sel.value) return;
     const r = byId(id);
-    assign(id, sel.value);
-    if (r && r.status === "submitted") updateStatus(id, "assigned", "Org admin", `Assigned to ${sel.value}.`);
+    await assign(id, sel.value);
+    if (r && r.status === "submitted") await updateStatus(id, "assigned", "Org admin", `Assigned to ${sel.value}.`);
     toast(`${id} assigned to ${sel.value}`);
     renderOps(root, state, go, params);
   }));

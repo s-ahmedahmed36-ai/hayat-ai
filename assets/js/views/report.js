@@ -1,11 +1,11 @@
 // Citizen report flow: photo -> location -> details -> send.
-import { el, toast, esc, clamp } from "../util.js?v=202612220105";
-import { t, pick, fmtNum, getLang } from "../i18n.js?v=202612220105";
-import { addReport, reports, districtOf, densityAt } from "../store.js?v=202612220105";
-import { classifyImage, CATEGORIES } from "../vision.js?v=202612220105";
-import { priority } from "../priority.js?v=202612220105";
-import { makeMap } from "../mapkit.js?v=202612220105";
-import { CAT_COLORS, CAT_ICON, catLabel, priBadge, statusChip, priorityFactors } from "../components.js?v=202612220105";
+import { el, toast, esc, clamp } from "../util.js?v=202612212304";
+import { t, pick, fmtNum, getLang } from "../i18n.js?v=202612212304";
+import { addReport, reports, districtOf, densityAt } from "../store.js?v=202612212304";
+import { classifyImage, CATEGORIES } from "../vision.js?v=202612212304";
+import { priority } from "../priority.js?v=202612212304";
+import { makeMap } from "../mapkit.js?v=202612212304";
+import { CAT_COLORS, CAT_ICON, catLabel, priBadge, statusChip, priorityFactors } from "../components.js?v=202612212304";
 
 const draft = {
   photo: null, photoName: null, ai: null, category: null,
@@ -365,8 +365,8 @@ export function renderReport(root, state, go) {
     if (draft.step === 3) {
       const box = stepEl;
       box.querySelector("#back4").addEventListener("click", () => { draft.step = 2; render(); });
-      box.querySelector("#submit").addEventListener("click", () => {
-        const r = addReport({
+      box.querySelector("#submit").addEventListener("click", async () => {
+        const r = await addReport({
           category: draft.category, lat: draft.lat, lng: draft.lng, description: draft.description,
           photo: draft.photo, anonymous: draft.anonymous, address: draft.address,
           ai: draft.ai ? { engine: draft.ai.engine, confidence: Math.round(draft.ai.confidence * 1000) / 1000, predicted: draft.ai.top, corrected: draft.ai.top !== draft.category, corrected_to: draft.ai.top !== draft.category ? draft.category : null } : null,
@@ -401,7 +401,7 @@ export function renderReport(root, state, go) {
     draft.model = "loading"; draft.modelProgress = 0;
     render();
     try {
-      const { classifyDeep, loadDeep } = await import("../clip.js?v=202612220105");
+      const { classifyDeep, loadDeep } = await import("../clip.js?v=202612212304");
       await loadDeep(({ pct }) => {
         draft.modelProgress = pct;
         const bar = main.querySelector(".conf-track .conf-fill");
@@ -439,7 +439,7 @@ export function renderReport(root, state, go) {
     render();
     if (draft.model === "ready") {
       try {
-        const { classifyDeep } = await import("../clip.js?v=202612220105");
+        const { classifyDeep } = await import("../clip.js?v=202612212304");
         const deep = await classifyDeep(dataUrl);
         draft.ai = deep;
         draft.category = deep.top;

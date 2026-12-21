@@ -1,11 +1,11 @@
 // Landing surface: what it is, what it does, and a live piece of the product.
-import { el, countUp, revealOn } from "../util.js?v=202612220105";
-import { t, fmtNum } from "../i18n.js?v=202612220105";
-import { reports, districts } from "../store.js?v=202612220105";
-import { priority } from "../priority.js?v=202612220105";
-import { statusCounts, responseHours, median, OPEN_STATUSES, active } from "../insights.js?v=202612220105";
-import { makeMap, drawPins } from "../mapkit.js?v=202612220105";
-import { CAT_COLORS, CAT_ICON, catLabel } from "../components.js?v=202612220105";
+import { el, countUp, revealOn } from "../util.js?v=202612212304";
+import { t, fmtNum } from "../i18n.js?v=202612212304";
+import { reports, districts } from "../store.js?v=202612212304";
+import { priority } from "../priority.js?v=202612212304";
+import { statusCounts, responseHours, median, OPEN_STATUSES, active } from "../insights.js?v=202612212304";
+import { makeMap, drawPins } from "../mapkit.js?v=202612212304";
+import { CAT_COLORS, CAT_ICON, catLabel } from "../components.js?v=202612212304";
 
 const ICONS = {
   vision: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="3"/><circle cx="12" cy="11" r="3.2"/><path d="M7 20h10"/></svg>`,

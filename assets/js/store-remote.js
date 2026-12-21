@@ -6,10 +6,10 @@
 //
 // Status: written, NOT yet exercised against a live project.
 
-import { CONFIG } from "./config.js?v=202612220105";
+import { CONFIG } from "./config.js?v=202612212304";
 
 let clientPromise = null;
-let state = { meta: null, districts: [], reports: [] };
+let state = { meta: null, districts: [], reports: [], audit: [] };
 const listeners = new Set();
 let channel = null;
 
@@ -74,6 +74,7 @@ export async function init() {
   }));
   state.reports = (reportsRes.data || []).map(rowToReport);
   state.meta = { name: "HAYAT AI", live: true };
+  await refreshAudit();
 
   if (!channel) {
     channel = sb.channel("reports-live")
@@ -91,6 +92,7 @@ async function refresh() {
   if (error) return;
   state.reports = (data || []).map(rowToReport);
   emit();
+  refreshAudit();
 }
 
 export const getState = () => state;
@@ -180,13 +182,18 @@ export async function confirm(id) {
   await refresh();
 }
 
-export async function auditLog() {
-  const sb = await client();
-  const { data } = await sb.from("report_events")
-    .select("report_id, kind, from_status, to_status, note, actor_name, at")
-    .order("at", { ascending: false }).limit(200);
-  return (data || []).map((e) => ({ id: e.report_id, status: e.to_status || e.from_status, by: e.actor_name, note: e.note, at: e.at }));
+// The audit view reads a cached copy so views can stay synchronous, exactly as
+// they are against the local store. Every refresh of the reports pulls it again.
+async function refreshAudit() {
+  try {
+    const sb = await client();
+    const { data } = await sb.from("report_events")
+      .select("report_id, kind, from_status, to_status, note, actor_name, at")
+      .order("at", { ascending: false }).limit(200);
+    state.audit = (data || []).map((e) => ({ id: e.report_id, status: e.to_status || e.from_status, by: e.actor_name, note: e.note, at: e.at }));
+  } catch { /* keep the previous copy */ }
 }
+export const auditLog = () => state.audit;
 
 export async function reset() { throw new Error("the remote store has no reset: reports are shared"); }
 
