@@ -23,6 +23,7 @@ The CLIP figure is measured on the same 15 photos the demo displays, so it is a 
 - Priority score with the five-factor breakdown shown next to every report.
 - Live map: OpenStreetMap tiles, clustering, filters by category, status, priority and a 7/30/90/120-day window, deep links per report.
 - Ops centre: KPIs, 14-week trend, category and area breakdowns, status transitions, crew assignment, audit log.
+- Role model in the UI: citizen, reviewer, field crew, org admin, super admin, analyst. A citizen opening the ops screen gets an access notice; a reviewer can change status but cannot assign; a field crew can only move work that is already assigned through in-progress to resolved; only an admin assigns. Every change records the acting role in the audit log.
 - Duplicate detection with merge, hotspot ranking against a 90-day baseline, weekly anomaly detection, hour-of-day distribution, 120-day time-lapse map.
 - Bilingual AR/EN interface with RTL, Arabic-Indic numerals and bilingual report text.
 - Persistence in `localStorage`, with a reset in the footer.
@@ -31,7 +32,7 @@ The CLIP figure is measured on the same 15 photos the demo displays, so it is a 
 
 | Gap | Reason |
 | --- | --- |
-| Accounts, JWT, enforced roles | No server. The role switch changes the UI only. `store.js` is the single file to replace with an API client. |
+| Accounts and enforced roles | No server yet. The role switch changes the UI only, and the audit log records whichever role the browser claims. Real enforcement needs the database policies already written in `supabase/schema.sql`; until they are deployed a determined user can edit their own storage. |
 | Shared data between devices | Static hosting. Reports you create live in your browser. |
 | Notifications (email, SMS, push) | Needs a backend worker reading status transitions. |
 | Photo upload storage | Photos stay in the browser as compressed data URLs; seed photos are static files. |
