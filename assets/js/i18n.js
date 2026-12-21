@@ -466,7 +466,7 @@ export function fmtDateTime(iso) {
 }
 export function relTime(iso) {
   const d = new Date(iso).getTime();
-  const diff = Date.now() - d;
+  const diff = Math.max(0, Date.now() - d);
   const mins = Math.round(diff / 60000);
   const ar2 = lang === "ar";
   if (mins < 60) return ar2 ? `قبل ${mins} د` : `${mins}m ago`;

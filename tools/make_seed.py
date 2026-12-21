@@ -101,6 +101,9 @@ def jitter(lat, lng, meters):
 
 
 def iso(dt):
+    # nothing in a demo dataset may sit in the future
+    if dt > NOW:
+        dt = NOW
     return dt.replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
