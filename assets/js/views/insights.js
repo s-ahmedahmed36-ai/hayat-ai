@@ -1,12 +1,12 @@
 // Insights: duplicates, hotspots, anomalies, response time, and the time-lapse map.
-import { el, esc, toast } from "../util.js?v=202612212307";
-import { t, getLang, fmtDate, fmtNum } from "../i18n.js?v=202612212307";
-import { reports, districts, merge, byId } from "../store.js?v=202612212307";
-import { priority, LEVEL_COLOR } from "../priority.js?v=202612212307";
-import { duplicateClusters } from "../dedupe.js?v=202612212307";
-import { hotspots, weekly, anomalies, responseHours, median, byDistrict, byHour, active, byCategory } from "../insights.js?v=202612212307";
-import { makeMap, drawPins } from "../mapkit.js?v=202612212307";
-import { CAT_COLORS, catLabel, priBadge, statusChip } from "../components.js?v=202612212307";
+import { el, esc, toast } from "../util.js?v=202612212309";
+import { t, getLang, fmtDate, fmtNum } from "../i18n.js?v=202612212309";
+import { reports, districts, merge, byId } from "../store.js?v=202612212309";
+import { priority, LEVEL_COLOR } from "../priority.js?v=202612212309";
+import { duplicateClusters } from "../dedupe.js?v=202612212309";
+import { hotspots, weekly, anomalies, responseHours, median, byDistrict, byHour, active, byCategory } from "../insights.js?v=202612212309";
+import { makeMap, drawPins } from "../mapkit.js?v=202612212309";
+import { CAT_COLORS, catLabel, priBadge, statusChip } from "../components.js?v=202612212309";
 
 export function renderInsights(root, state, go, params) {
   const all = reports();

@@ -1,11 +1,11 @@
 // Citizen report flow: photo -> location -> details -> send.
-import { el, toast, esc, clamp } from "../util.js?v=202612212307";
-import { t, pick, fmtNum, getLang } from "../i18n.js?v=202612212307";
-import { addReport, reports, districtOf, densityAt } from "../store.js?v=202612212307";
-import { classifyImage, CATEGORIES } from "../vision.js?v=202612212307";
-import { priority } from "../priority.js?v=202612212307";
-import { makeMap } from "../mapkit.js?v=202612212307";
-import { CAT_COLORS, CAT_ICON, catLabel, priBadge, statusChip, priorityFactors } from "../components.js?v=202612212307";
+import { el, toast, esc, clamp } from "../util.js?v=202612212309";
+import { t, pick, fmtNum, getLang } from "../i18n.js?v=202612212309";
+import { addReport, reports, districtOf, densityAt } from "../store.js?v=202612212309";
+import { classifyImage, CATEGORIES } from "../vision.js?v=202612212309";
+import { priority } from "../priority.js?v=202612212309";
+import { makeMap } from "../mapkit.js?v=202612212309";
+import { CAT_COLORS, CAT_ICON, catLabel, priBadge, statusChip, priorityFactors } from "../components.js?v=202612212309";
 
 const draft = {
   photo: null, photoName: null, ai: null, category: null,
@@ -401,7 +401,7 @@ export function renderReport(root, state, go) {
     draft.model = "loading"; draft.modelProgress = 0;
     render();
     try {
-      const { classifyDeep, loadDeep } = await import("../clip.js?v=202612212307");
+      const { classifyDeep, loadDeep } = await import("../clip.js?v=202612212309");
       await loadDeep(({ pct }) => {
         draft.modelProgress = pct;
         const bar = main.querySelector(".conf-track .conf-fill");
@@ -439,7 +439,7 @@ export function renderReport(root, state, go) {
     render();
     if (draft.model === "ready") {
       try {
-        const { classifyDeep } = await import("../clip.js?v=202612212307");
+        const { classifyDeep } = await import("../clip.js?v=202612212309");
         const deep = await classifyDeep(dataUrl);
         draft.ai = deep;
         draft.category = deep.top;

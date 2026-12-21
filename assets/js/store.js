@@ -10,7 +10,7 @@
 // Views import from here and never learn which one is live. Swapping backends is
 // therefore a config change, not a rewrite.
 
-import { CONFIG } from "./config.js?v=202612212307";
+import { CONFIG } from "./config.js?v=202612212309";
 
 const listeners = new Set();
 let impl = null;
@@ -26,7 +26,7 @@ export function isShared() {
 
 async function load() {
   if (!impl) {
-    impl = CONFIG.supabase ? await import("./store-remote.js?v=202612212307") : await import("./store-local.js?v=202612212307");
+    impl = CONFIG.supabase ? await import("./store-remote.js?v=202612212309") : await import("./store-local.js?v=202612212309");
     impl.subscribe(() => listeners.forEach((fn) => fn(getState())));
   }
   return impl;

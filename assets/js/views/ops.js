@@ -1,11 +1,11 @@
 // Operations centre: triage, assign, close. Every action lands in the audit log.
-import { el, esc, toast, sparkline } from "../util.js?v=202612212307";
-import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612212307";
-import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612212307";
-import { priority, LEVEL_COLOR } from "../priority.js?v=202612212307";
-import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612212307";
-import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612212307";
-import { activeRole, can, isBackend, setDemoRole, ROLES } from "../auth.js?v=202612212307";
+import { el, esc, toast, sparkline } from "../util.js?v=202612212309";
+import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612212309";
+import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612212309";
+import { priority, LEVEL_COLOR } from "../priority.js?v=202612212309";
+import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612212309";
+import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612212309";
+import { activeRole, can, isBackend, setDemoRole, ROLES } from "../auth.js?v=202612212309";
 
 const TEAMS = {
   road_damage: ["Roads crew 3", "Roads crew 7", "Paving unit B"],
@@ -22,7 +22,7 @@ export function renderOps(root, state, go, params) {
     root.innerHTML = `<div class="wrap" style="padding:64px 0"><div class="card" style="padding:28px">
       <h2 style="margin:0 0 8px">${esc(t("ops.noaccess.title"))}</h2>
       <p class="muted small" style="margin:0 0 16px">${esc(t("ops.noaccess.body"))}</p>
-      ${isBackend() ? "" : `<div class="tabs ink" id="roles">
+      ${isBackend() ? "" : `<div class="tabs" id="roles">
         <button data-role="citizen" class="${role === "citizen" ? "on" : ""}">Citizen</button>
         <button data-role="reviewer" class="${role === "reviewer" ? "on" : ""}">Reviewer</button>
         <button data-role="field" class="${role === "field" ? "on" : ""}">Field</button>
