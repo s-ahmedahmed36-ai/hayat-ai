@@ -69,3 +69,30 @@ to fix before the LinkedIn post goes out next week.
 Which account the project lives under. Supabase sign-in with his existing GitHub account
 (`s-ahmedahmed36-ai`) keeps everything under one identity and costs nothing; the alternative is
 Firebase under a Google account, which trades the SQL/RLS advantage for limits we do not need.
+
+---
+
+## Schema v2 — what changed for the startup bar
+
+The first draft was a demo-shaped schema. `supabase/schema.sql` now models the thing this becomes:
+
+- **Organisations and crews are tables.** A municipality, a contractor and a volunteer group are the
+  same shape; a crew carries the categories it handles; a profile points at its org and crew. Crew
+  workload and median resolution time are a view, not a client-side loop.
+- **History is append-only and written by a trigger.** `report_events` has no insert policy for any
+  role: rows are produced by a `SECURITY DEFINER` trigger on `reports`, so a client cannot forge an
+  audit entry, and a citizen's status change is rejected in the trigger before it reaches a policy.
+- **Priority is computed in Postgres**, by the same five factors the UI explains, stored in
+  `priority_score` so the queue can be indexed and sorted server-side. A nightly `pg_cron` job
+  re-scores open reports because the age factor moves with the calendar.
+- **Indexes match the queries the dashboards run**: partial indexes for the open queue and the map's
+  bounding box, a trigram index over both descriptions for search, and per-district and per-crew
+  indexes for the aggregate views.
+- **Media is its own table**, so a report can carry more than one photo and storage paths are not
+  duplicated in a text column.
+- **Votes are rows with a unique key**, and the counter is maintained by a trigger rather than by a
+  client sending `confirmations + 1`.
+- **Soft delete** (`deleted_at`) instead of hard deletes, with every read policy filtering on it.
+
+Still true: none of this is applied yet, and no policy has been exercised. The moment it is applied,
+the first test is a second account failing to do something it should not.
