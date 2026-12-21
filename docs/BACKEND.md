@@ -36,8 +36,10 @@ Prices checked 21 December 2026 from each provider's own pricing page.
 - The client is a CDN script (`@supabase/supabase-js`), so the site stays static on GitHub Pages.
 
 **Cost: $0** while it is a portfolio project. The one real catch is that a free project pauses after
-seven days with no traffic; a scheduled ping (a GitHub Action hitting the REST endpoint daily) keeps
-it awake for free, or $25/month for Pro removes the pause and adds backups. I would start free with
+seven days with no traffic; a scheduled ping keeps it awake for free - a GitHub Action hitting the
+REST endpoint once a day, or any external cron. Pushing that workflow file needs a token with
+`workflow` scope; the current token has only `repo`, so it is a one-minute step later, or the ping
+can live anywhere else, or $25/month for Pro removes the pause and adds backups. I would start free with
 the ping, and say plainly that Pro is the price of "always on, backed up".
 
 ## Migration, in order (each step leaves the site working)
