@@ -89,6 +89,7 @@ create table if not exists reports (
   priority_score  integer,
   priority_level  priority_level,
   anonymous       boolean not null default true,
+  is_demo         boolean not null default false,   -- seeded sample data, labelled in the UI
   confirmations   integer not null default 0,
   merged_into     text references reports(id),
   created_by      uuid references auth.users on delete set null,
@@ -103,6 +104,7 @@ create index if not exists reports_district_idx on reports (district_id, created
 create index if not exists reports_created_idx on reports (created_at desc) where deleted_at is null;
 create index if not exists reports_crew_idx    on reports (assigned_crew) where assigned_crew is not null;
 create index if not exists reports_bbox_idx    on reports (lat, lng);
+create index if not exists reports_demo_idx    on reports (is_demo) where is_demo;
 create index if not exists reports_search_idx  on reports using gin ((coalesce(description_en,'') || ' ' || coalesce(description_ar,'')) gin_trgm_ops);
 create index if not exists reports_open_idx    on reports (created_at) where status in ('submitted','under_review','assigned','in_progress');
 

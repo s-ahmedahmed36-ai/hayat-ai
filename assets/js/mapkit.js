@@ -1,5 +1,5 @@
 // Leaflet helpers: dark basemap, priority-coloured pins, light-weight clustering.
-import { LEVEL_COLOR } from "./priority.js?v=202612211705";
+import { LEVEL_COLOR } from "./priority.js?v=202612211710";
 
 const TILE_OSM = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
