@@ -6,7 +6,7 @@
 //
 // Status: written, NOT yet exercised against a live project.
 
-import { CONFIG } from "./config.js?v=202612212304";
+import { CONFIG } from "./config.js?v=202612212306";
 
 let clientPromise = null;
 let state = { meta: null, districts: [], reports: [], audit: [] };

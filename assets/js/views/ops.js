@@ -1,11 +1,11 @@
 // Operations centre: triage, assign, close. Every action lands in the audit log.
-import { el, esc, toast, sparkline } from "../util.js?v=202612212304";
-import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612212304";
-import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612212304";
-import { priority, LEVEL_COLOR } from "../priority.js?v=202612212304";
-import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612212304";
-import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612212304";
-import { activeRole, can, isBackend, setDemoRole, ROLES } from "../auth.js?v=202612212304";
+import { el, esc, toast, sparkline } from "../util.js?v=202612212306";
+import { t, getLang, fmtDate, fmtDateTime, relTime, fmtNum } from "../i18n.js?v=202612212306";
+import { reports, districts, updateStatus, assign, auditLog, byId } from "../store.js?v=202612212306";
+import { priority, LEVEL_COLOR } from "../priority.js?v=202612212306";
+import { statusCounts, byCategory, byDistrict, weekly, responseHours, median, OPEN_STATUSES, active, slaState } from "../insights.js?v=202612212306";
+import { CAT_COLORS, catLabel, statusLabel, statusChip, priBadge, priLabel, areaName, kpiTile } from "../components.js?v=202612212306";
+import { activeRole, can, isBackend, setDemoRole, ROLES } from "../auth.js?v=202612212306";
 
 const TEAMS = {
   road_damage: ["Roads crew 3", "Roads crew 7", "Paving unit B"],
@@ -18,6 +18,13 @@ const TEAMS = {
 
 export function renderOps(root, state, go, params) {
   const role = activeRole();
+  if (!can("canSeeOps")) {
+    root.innerHTML = `<div class="wrap" style="padding:64px 0"><div class="card" style="padding:28px">
+      <h2 style="margin:0 0 8px">${esc(t("ops.noaccess.title"))}</h2>
+      <p class="muted small" style="margin:0">${esc(t("ops.noaccess.body"))}</p>
+    </div></div>`;
+    return;
+  }
   const all = reports();
   const act = active(all);
   const counts = statusCounts(all);
@@ -48,6 +55,7 @@ export function renderOps(root, state, go, params) {
         <span class="pill" style="background:rgba(255,255,255,.07);color:#cfdbe8;border-color:rgba(255,255,255,.1)">
           ${esc(t("ops.role"))}: ${(ROLES[role] || ROLES.citizen).label}${isBackend() ? "" : " (demo)"}</span>
         ${isBackend() ? "" : `<div class="tabs ink" id="roles">
+          <button data-role="citizen" class="${role === "citizen" ? "on" : ""}">Citizen</button>
           <button data-role="reviewer" class="${role === "reviewer" ? "on" : ""}">Reviewer</button>
           <button data-role="field" class="${role === "field" ? "on" : ""}">Field</button>
           <button data-role="org_admin" class="${role === "org_admin" ? "on" : ""}">Admin</button>
@@ -137,7 +145,12 @@ export function renderOps(root, state, go, params) {
               <td>${can("canTriage") ? `<select data-action="status" data-id="${esc(r.id)}">
                 ${["submitted", "under_review", "assigned", "in_progress", "resolved", "rejected"].map((s) =>
                   `<option value="${s}" ${s === r.status ? "selected" : ""}>${statusLabel(s)}</option>`).join("")}
-              </select>` : `<span class="ink-muted small">${statusLabel(r.status)}</span>`}</td>
+              </select>`
+                : can("canProgress") && ["assigned", "in_progress"].includes(r.status) ? `<select data-action="status" data-id="${esc(r.id)}">
+                ${["in_progress", "resolved"].map((s) =>
+                  `<option value="${s}" ${s === r.status ? "selected" : ""}>${statusLabel(s)}</option>`).join("")}
+              </select>`
+                : `<span class="ink-muted small">${statusLabel(r.status)}</span>`}</td>
               <td>${can("canAssign") ? `<select data-action="assign" data-id="${esc(r.id)}">
                 <option value="">—</option>
                 ${(TEAMS[r.category] || []).map((tm) => `<option value="${esc(tm)}" ${tm === r.assigned_to ? "selected" : ""}>${esc(tm)}</option>`).join("")}

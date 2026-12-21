@@ -5,21 +5,21 @@
 // configured the role comes from the profiles row the database enforces, so the
 // UI is reflecting an authority rather than granting one.
 
-import { CONFIG } from "./config.js?v=202612212304";
-import { el, esc, toast, modal } from "./util.js?v=202612212304";
-import { t, getLang } from "./i18n.js?v=202612212304";
+import { CONFIG } from "./config.js?v=202612212306";
+import { el, esc, toast, modal } from "./util.js?v=202612212306";
+import { t, getLang } from "./i18n.js?v=202612212306";
 
 const DEMO_ROLE_KEY = "hayat.demoRole";
 let session = null;      // { id, email, role, fullName } | null
 let listeners = new Set();
 
 export const ROLES = {
-  citizen: { label: "Citizen", canTriage: false, canAssign: false, canSeeOps: false },
-  reviewer: { label: "Reviewer", canTriage: true, canAssign: false, canSeeOps: true },
-  field: { label: "Field crew", canTriage: false, canAssign: false, canSeeOps: true },
-  org_admin: { label: "Org admin", canTriage: true, canAssign: true, canSeeOps: true },
-  super_admin: { label: "Super admin", canTriage: true, canAssign: true, canSeeOps: true },
-  analyst: { label: "Analyst", canTriage: false, canAssign: false, canSeeOps: true },
+  citizen: { label: "Citizen", canTriage: false, canAssign: false, canProgress: false, canSeeOps: false },
+  reviewer: { label: "Reviewer", canTriage: true, canAssign: false, canProgress: true, canSeeOps: true },
+  field: { label: "Field crew", canTriage: false, canAssign: false, canProgress: true, canSeeOps: true },
+  org_admin: { label: "Org admin", canTriage: true, canAssign: true, canProgress: true, canSeeOps: true },
+  super_admin: { label: "Super admin", canTriage: true, canAssign: true, canProgress: true, canSeeOps: true },
+  analyst: { label: "Analyst", canTriage: false, canAssign: false, canProgress: false, canSeeOps: true },
 };
 
 export const isBackend = () => !!CONFIG.supabase;
