@@ -5,9 +5,9 @@
 // configured the role comes from the profiles row the database enforces, so the
 // UI is reflecting an authority rather than granting one.
 
-import { CONFIG } from "./config.js?v=202612212306";
-import { el, esc, toast, modal } from "./util.js?v=202612212306";
-import { t, getLang } from "./i18n.js?v=202612212306";
+import { CONFIG } from "./config.js?v=202612212307";
+import { el, esc, toast, modal } from "./util.js?v=202612212307";
+import { t, getLang } from "./i18n.js?v=202612212307";
 
 const DEMO_ROLE_KEY = "hayat.demoRole";
 let session = null;      // { id, email, role, fullName } | null

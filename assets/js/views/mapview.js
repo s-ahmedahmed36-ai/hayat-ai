@@ -1,10 +1,10 @@
 // Live map: filters on the left, the city in the middle, the report on the right.
-import { el, esc, toast } from "../util.js?v=202612212306";
-import { t, getLang, fmtDate, fmtNum } from "../i18n.js?v=202612212306";
-import { reports, districts, byId } from "../store.js?v=202612212306";
-import { priority, LEVEL_COLOR } from "../priority.js?v=202612212306";
-import { makeMap, drawPins } from "../mapkit.js?v=202612212306";
-import { CAT_COLORS, CAT_ICON, catLabel, statusChip, priBadge, reportRowHTML, reportDetailHTML, statusLabel, priLabel } from "../components.js?v=202612212306";
+import { el, esc, toast } from "../util.js?v=202612212307";
+import { t, getLang, fmtDate, fmtNum } from "../i18n.js?v=202612212307";
+import { reports, districts, byId } from "../store.js?v=202612212307";
+import { priority, LEVEL_COLOR } from "../priority.js?v=202612212307";
+import { makeMap, drawPins } from "../mapkit.js?v=202612212307";
+import { CAT_COLORS, CAT_ICON, catLabel, statusChip, priBadge, reportRowHTML, reportDetailHTML, statusLabel, priLabel } from "../components.js?v=202612212307";
 
 const OPEN = ["submitted", "under_review", "assigned", "in_progress"];
 
