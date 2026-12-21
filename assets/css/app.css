@@ -248,6 +248,10 @@ img { display: block; max-width: 100%; }
   box-shadow: var(--shadow-lg); border: 1px solid rgba(255,255,255,.06); aspect-ratio: 4 / 3.4;
 }
 .map-card .leaflet-container { background: #0a1626; }
+.map-dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.92) saturate(0.75); }
+.map-dark { background: #0a1626; }
+.map-dark .leaflet-control-attribution { background: rgba(10,22,38,.8) !important; color: #8ba0b8 !important; }
+.map-dark .leaflet-control-attribution a { color: #b8cadb !important; }
 .map-float {
   position: absolute; z-index: 500; background: rgba(10, 22, 38, 0.86); backdrop-filter: blur(10px);
   border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 12px 14px; color: #fff;

@@ -1,9 +1,8 @@
 // Leaflet helpers: dark basemap, priority-coloured pins, light-weight clustering.
 import { LEVEL_COLOR } from "./priority.js";
 
-const TILE_DARK = "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png";
-const TILE_LIGHT = "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
-const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>';
+const TILE_OSM = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
 
 export function makeMap(node, { center = [30.0444, 31.2357], zoom = 11, dark = true, interactive = true } = {}) {
   const L = window.L;
@@ -16,9 +15,8 @@ export function makeMap(node, { center = [30.0444, 31.2357], zoom = 11, dark = t
     attributionControl: true,
     preferCanvas: true,
   });
-  L.tileLayer(dark ? TILE_DARK : TILE_LIGHT, {
-    attribution: ATTR, maxZoom: 19, subdomains: "abcd",
-  }).addTo(map);
+  if (dark) node.classList.add("map-dark");
+  L.tileLayer(TILE_OSM, { attribution: ATTR, maxZoom: 19 }).addTo(map);
   return map;
 }
 

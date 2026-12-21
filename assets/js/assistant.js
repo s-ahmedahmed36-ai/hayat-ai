@@ -17,9 +17,8 @@ const INTENTS = [
 ];
 
 export function mountAssistant(root) {
-  const fab = el("button", { class: "fab", id: "fab" },
-    `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5z"/></svg>`,
-    t("assist.title"));
+  const fab = el("button", { class: "fab", id: "fab" });
+  fab.innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span>${esc(t("assist.title"))}</span>`;
   const panel = el("div", { class: "assistant hidden", id: "assistant" });
   panel.innerHTML = `
     <header>
