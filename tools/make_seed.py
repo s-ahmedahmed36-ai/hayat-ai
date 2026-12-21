@@ -8,7 +8,7 @@ import json, math, random, hashlib
 from datetime import datetime, timedelta, timezone
 
 random.seed(20261221)
-NOW = datetime(2026, 12, 21, 15, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 12, 21, 6, 0, tzinfo=timezone.utc)
 
 DISTRICTS = [
     ("downtown", "Downtown", "وسط البلد", 30.0444, 31.2357, 18000),

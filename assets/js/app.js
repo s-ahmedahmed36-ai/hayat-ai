@@ -1,14 +1,14 @@
 // App shell: routing, navigation, language switch, footer, assistant.
-import { el, esc, toast } from "./util.js?v=202612211612";
-import { t, initLang, getLang, setLang, onLangChange, fmtNum } from "./i18n.js?v=202612211612";
-import { init, reports, reset, districts } from "./store.js?v=202612211612";
-import { renderLanding } from "./views/landing.js?v=202612211612";
-import { renderReport } from "./views/report.js?v=202612211612";
-import { renderMap } from "./views/mapview.js?v=202612211612";
-import { renderOps } from "./views/ops.js?v=202612211612";
-import { renderInsights } from "./views/insights.js?v=202612211612";
-import { renderAbout } from "./views/about.js?v=202612211612";
-import { mountAssistant } from "./assistant.js?v=202612211612";
+import { el, esc, toast } from "./util.js?v=202612211615";
+import { t, initLang, getLang, setLang, onLangChange, fmtNum } from "./i18n.js?v=202612211615";
+import { init, reports, reset, districts } from "./store.js?v=202612211615";
+import { renderLanding } from "./views/landing.js?v=202612211615";
+import { renderReport } from "./views/report.js?v=202612211615";
+import { renderMap } from "./views/mapview.js?v=202612211615";
+import { renderOps } from "./views/ops.js?v=202612211615";
+import { renderInsights } from "./views/insights.js?v=202612211615";
+import { renderAbout } from "./views/about.js?v=202612211615";
+import { mountAssistant } from "./assistant.js?v=202612211615";
 
 const NAV = [
   ["/", "nav.home"],
