@@ -12,8 +12,9 @@ export async function renderAbout(root) {
 
   const works = [
     ["Report flow", "Photo, map pin, description, anonymous option. The photo is downscaled in the browser and classified there — nothing is uploaded."],
-    ["Vision Lite classifier", `An on-device feature model over colour, texture and edge statistics. Runs in milliseconds, no download, no network. Its top category is a suggestion: a human correction always overrides it and is stored as the label.`],
-    ["Vision Deep (optional)", "CLIP zero-shot through transformers.js. Opt-in because the quantised weights are about 150 MB and are downloaded once. This one is a real pretrained model; Vision Lite is a transparent heuristic."],
+    ["Vision Deep — CLIP zero-shot", "A real pretrained model (CLIP ViT-B/32) running in the browser through transformers.js. One-time download of about 150 MB, then cached. Measured on the 15 labelled demo photos: 13/15 correct (86.7%). Nothing is uploaded; inference is local."],
+    ["Vision Lite — offline fallback", "A transparent feature model over colour, texture and edge statistics, trained by logistic regression on the same 15 photos. Instant and offline, but weak: leave-one-out accuracy is 3/15 (20%). It exists so the app still answers when the deep model is not downloaded, and it is labelled as an estimate."],
+    ["Human correction", "The model's answer is a suggestion. Correcting it is one tap, the correction is stored as the label, and it raises the report's information-confidence factor."],
     ["Priority engine", "Five weighted factors — severity, people affected, time unresolved, repeat reports nearby, information confidence — with the breakdown shown next to every score, so a reviewer can disagree with it."],
     ["Live map", "Leaflet, CARTO basemap, grid clustering, filters for category, status, priority and a 120-day window. Every report has a deep link."],
     ["Ops centre", "KPIs, 14-week trend, category and area breakdowns, status changes, assignment to crews, an audit log of every transition."],

@@ -28,7 +28,7 @@ The requirement that shaped every decision: **it has to be a link he can open on
 
 So the whole product is a static site:
 
-- **Classification runs in the browser.** Vision Lite reduces the image to colour, texture and edge statistics and scores five categories in ~15 ms with no network. An optional CLIP zero-shot engine (transformers.js) gives a second opinion when the user opts into the ~150 MB download.
+- **Classification runs in the browser.** CLIP ViT-B/32 zero-shot through transformers.js: a one-time ~150 MB download, then local inference with no upload. Measured **13/15 correct (86.7%)** on the 15 labelled demo photos. A tiny feature model ("Vision Lite", ~15 ms, offline, 3/15) is kept as a clearly labelled fallback.
 - **The data layer is one file.** `assets/js/store.js` is the only module that knows where reports come from. Today: a JSON seed plus a versioned localStorage overlay. Tomorrow: the same interface against an API.
 - **No framework, no build step.** ES modules served straight from the repository, so what you read is what runs. Leaflet and CARTO provide the map; fonts come from Google Fonts; nothing else is loaded.
 - **The map is real.** OpenStreetMap data, CARTO basemaps, real Cairo coordinates, custom grid clustering.
@@ -70,11 +70,17 @@ python3 -m http.server 8080     # any static server works
 # open http://localhost:8080
 ```
 
-Regenerate the demo data (deterministic, seeded RNG):
+Regenerate the demo data (deterministic, seeded RNG) or retrain the fallback classifier:
 
 ```bash
 python3 tools/make_seed.py
+python3 tools/train_vision.py
 ```
+
+Measure the classifiers yourself, in a real browser, on the photos in this repository:
+
+- `lab/clip-eval.html` — CLIP zero-shot, prints per-image results
+- `lab/eval.html` — Vision Lite, prints accuracy and a confusion matrix
 
 ## Deploy
 

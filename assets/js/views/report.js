@@ -10,7 +10,7 @@ import { CAT_COLORS, CAT_ICON, catLabel, priBadge, statusChip, priorityFactors }
 const draft = {
   photo: null, photoName: null, ai: null, category: null,
   lat: null, lng: null, address: "", description: "", anonymous: true,
-  step: 0, busy: false, deepState: "idle", deepProgress: 0, result: null,
+  step: 0, busy: false, model: "idle", modelProgress: 0, result: null,
 };
 
 export function renderReport(root, state, go) {
@@ -47,33 +47,50 @@ export function renderReport(root, state, go) {
   }
 
   function aiPanel() {
-    if (!draft.ai) {
+    if (!draft.ai && !draft.photo) {
       return `<div class="card card-pad">
         <div class="card-title">${esc(t("report.ai.title"))}</div>
         <p class="small dim" style="margin-top:8px">${esc(t("report.ai.none"))}</p>
+        ${modelOffer()}
       </div>`;
     }
-    const rows = draft.ai.probs.map((p) => `
-      <div class="conf-row ${p.category === draft.category ? "chosen" : ""} ${p.category === draft.ai.top ? "top" : ""}" data-pick="${p.category}">
+    const rows = (draft.ai ? draft.ai.probs : []).map((p) => `
+      <div class="conf-row ${p.category === draft.category ? "chosen" : ""} ${draft.ai && p.category === draft.ai.top ? "top" : ""}" data-pick="${p.category}">
         <span class="name">${catLabel(p.category)}</span>
         <span class="val">${Math.round(p.p * 100)}%</span>
         <div class="conf-track"><div class="conf-fill" style="width:${Math.round(p.p * 100)}%"></div></div>
       </div>`).join("");
-    const engine = draft.ai.engine === "deep" ? "CLIP zero-shot" : "Vision Lite";
+    const engine = draft.ai ? (draft.ai.engine === "deep" ? "CLIP zero-shot" : "Vision Lite") : "";
     return `<div class="card card-pad stack">
       <div class="row-between">
         <div class="card-title">${esc(t("report.ai.title"))}</div>
-        <span class="pill">${esc(t("report.ai.engine"))}: ${engine}${draft.ai.ms ? ` · ${draft.ai.ms} ms` : ""}</span>
+        ${engine ? `<span class="pill">${esc(t("report.ai.engine"))}: ${engine}${draft.ai.ms ? ` · ${draft.ai.ms} ms` : ""}</span>` : ""}
       </div>
-      <div class="confidence">${rows}</div>
+      ${rows ? `<div class="confidence">${rows}</div>` : ""}
+      ${draft.ai && draft.ai.engine === "lite" ? `<div class="notice">Fast offline estimate. It is a feature model, not a neural network, and it is often wrong — load the deep model for a real answer, or just pick the category yourself.</div>` : ""}
       <p class="small dim">${esc(t("report.ai.correct"))}</p>
-      ${draft.ai.ambiguous ? `<div class="notice">The model is not certain. Your choice is recorded as the label.</div>` : ""}
-      <div class="row" style="gap:8px;flex-wrap:wrap">
-        <button class="btn btn-ghost btn-sm" id="deep-btn" ${draft.deepState === "loading" ? "disabled" : ""}>
-          ${draft.deepState === "loading" ? `Loading CLIP… ${draft.deepProgress}%` : draft.deepState === "done" ? "Second opinion (CLIP) loaded" : "Second opinion: CLIP zero-shot (~150 MB, once)"}
-        </button>
-      </div>
-      ${draft.deepState === "error" ? `<div class="notice">The deep model could not load on this network. Vision Lite stays available offline.</div>` : ""}
+      ${modelOffer()}
+    </div>`;
+  }
+
+  function modelOffer() {
+    if (draft.model === "ready") {
+      return `<div class="row" style="gap:8px"><span class="pill pill-live"><span class="dot"></span>CLIP zero-shot ready</span>
+        <span class="small dim">on-device, cached</span></div>`;
+    }
+    if (draft.model === "loading") {
+      return `<div class="stack" style="gap:6px">
+        <div class="row-between"><span class="small"><b>Downloading the vision model</b> — one time, then cached</span><span class="small mono">${draft.modelProgress}%</span></div>
+        <div class="conf-track"><div class="conf-fill" style="width:${draft.modelProgress}%;background:var(--nile-500)"></div></div>
+        <span class="tiny dim">You can keep going: the category can be chosen by hand.</span>
+      </div>`;
+    }
+    if (draft.model === "error") {
+      return `<div class="notice">The vision model could not load on this network. Pick the category yourself — it is recorded as a human label.</div>`;
+    }
+    return `<div class="notice info" style="align-items:center;justify-content:space-between;gap:12px">
+      <span><b>Deep model (CLIP zero-shot).</b> About 150 MB, downloaded once and cached on this device. Measured 13/15 correct on the demo set; the fast mode above is much weaker.</span>
+      <button class="btn btn-primary btn-sm" id="load-model" style="flex:0 0 auto">Load it</button>
     </div>`;
   }
 
@@ -253,7 +270,7 @@ export function renderReport(root, state, go) {
       main.querySelector("#again")?.addEventListener("click", () => {
         Object.assign(draft, {
           photo: null, photoName: null, ai: null, category: null, lat: null, lng: null,
-          address: "", description: "", anonymous: true, step: 0, result: null, deepState: "idle", deepProgress: 0,
+          address: "", description: "", anonymous: true, step: 0, result: null, model: draft.model, modelProgress: 0,
         });
         render();
       });
@@ -375,26 +392,30 @@ export function renderReport(root, state, go) {
       draft.category = row.dataset.pick;
       render();
     }));
-    const deepBtn = main.querySelector("#deep-btn");
-    if (deepBtn) deepBtn.addEventListener("click", () => runDeep());
+    const loadBtn = main.querySelector("#load-model");
+    if (loadBtn) loadBtn.addEventListener("click", () => loadModel());
   }
 
-  async function runDeep() {
-    if (!draft.photo) return;
-    draft.deepState = "loading"; draft.deepProgress = 0;
+  async function loadModel() {
+    if (draft.model === "loading" || draft.model === "ready") return;
+    draft.model = "loading"; draft.modelProgress = 0;
     render();
     try {
-      const { classifyDeep } = await import("../clip.js");
-      const res = await classifyDeep(draft.photo, ({ pct }) => {
-        draft.deepProgress = pct;
-        const btn = main.querySelector("#deep-btn");
-        if (btn) btn.textContent = `Loading CLIP… ${pct}%`;
+      const { classifyDeep, loadDeep } = await import("../clip.js");
+      await loadDeep(({ pct }) => {
+        draft.modelProgress = pct;
+        const bar = main.querySelector(".conf-track .conf-fill");
+        const label = main.querySelector(".small.mono");
+        if (bar && draft.model === "loading") bar.style.width = pct + "%";
+        if (label) label.textContent = pct + "%";
       });
-      draft.ai = res;
-      draft.category = res.top;
-      draft.deepState = "done";
+      draft.model = "ready";
+      if (draft.photo) {
+        const res = await classifyDeep(draft.photo);
+        draft.ai = res; draft.category = res.top;
+      }
     } catch (err) {
-      draft.deepState = "error";
+      draft.model = "error";
     }
     render();
   }
@@ -416,6 +437,15 @@ export function renderReport(root, state, go) {
     }
     draft.busy = false;
     render();
+    if (draft.model === "ready") {
+      try {
+        const { classifyDeep } = await import("../clip.js");
+        const deep = await classifyDeep(dataUrl);
+        draft.ai = deep;
+        draft.category = deep.top;
+        render();
+      } catch (err) { /* keep the fast estimate */ }
+    }
   }
 
   render();
