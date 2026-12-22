@@ -64,6 +64,7 @@ begin
 
   update profiles set role = p_role,
                       full_name = coalesce(p_full_name, full_name),
+                      email = v_email,
                       crew_id = p_crew
   where id = v_id;
   return v_id;
@@ -89,3 +90,15 @@ create policy profiles_staff_read on profiles for select
   using (current_role_name() in ('org_admin','super_admin','reviewer'));
 
 grant select on crews to authenticated;
+
+-- keep the email on the profile so the admin screen can show who is who
+create or replace function handle_new_user() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.profiles (id, full_name, role, email)
+  values (new.id,
+          coalesce(new.raw_user_meta_data->>'full_name', split_part(new.email,'@',1)),
+          case when (select count(*) from public.profiles) = 0 then 'super_admin'::app_role else 'citizen'::app_role end,
+          lower(new.email));
+  return new;
+end $$;
