@@ -17,7 +17,11 @@
 
 create extension if not exists "pgcrypto";
 create extension if not exists pg_trgm;
-create extension if not exists pg_cron;
+do $$ begin
+  create extension if not exists pg_cron;
+exception when others then
+  raise notice 'pg_cron unavailable here; the nightly rescore is skipped (see below)';
+end $$;
 
 -- ---------- enums ----------
 do $$ begin create type app_role as enum ('citizen','reviewer','field','org_admin','super_admin','analyst');
@@ -398,7 +402,11 @@ create or replace view crew_workload as
   group by c.id, c.name;
 
 -- priority ages with the report, so refresh it nightly
-select cron.schedule('refresh-priorities', '15 2 * * *', $$
-  update reports set updated_at = updated_at
-  where status in ('submitted','under_review','assigned','in_progress') and deleted_at is null;
-$$);
+do $$ begin
+  perform cron.schedule('refresh-priorities', '15 2 * * *', $cron$
+    update reports set updated_at = updated_at
+    where status in ('submitted','under_review','assigned','in_progress') and deleted_at is null;
+  $cron$);
+exception when others then
+  raise notice 'nightly priority rescore not scheduled (pg_cron unavailable)';
+end $$;
