@@ -1,24 +1,27 @@
 // App shell: routing, navigation, language switch, footer, assistant.
-import { el, esc, toast } from "./util.js?v=202612222118";
-import { t, initLang, getLang, setLang, onLangChange, fmtNum } from "./i18n.js?v=202612222118";
-import { init, reports, reset, districts } from "./store.js?v=202612222118";
-import { renderLanding } from "./views/landing.js?v=202612222118";
-import { renderReport } from "./views/report.js?v=202612222118";
-import { renderMap } from "./views/mapview.js?v=202612222118";
-import { renderOps } from "./views/ops.js?v=202612222118";
-import { renderInsights } from "./views/insights.js?v=202612222118";
-import { renderAbout } from "./views/about.js?v=202612222118";
-import { mountAssistant } from "./assistant.js?v=202612222118";
-import { refreshSession, statusPill } from "./auth.js?v=202612222118";
+import { el, esc, toast } from "./util.js?v=202612222127";
+import { t, initLang, getLang, setLang, onLangChange, fmtNum } from "./i18n.js?v=202612222127";
+import { init, reports, reset, districts } from "./store.js?v=202612222127";
+import { renderLanding } from "./views/landing.js?v=202612222127";
+import { renderReport } from "./views/report.js?v=202612222127";
+import { renderMap } from "./views/mapview.js?v=202612222127";
+import { renderOps } from "./views/ops.js?v=202612222127";
+import { renderInsights } from "./views/insights.js?v=202612222127";
+import { renderAbout } from "./views/about.js?v=202612222127";
+import { renderAdmin } from "./views/admin.js?v=202612222127";
+import { mountAssistant } from "./assistant.js?v=202612222127";
+import { refreshSession, statusPill, can } from "./auth.js?v=202612222127";
 
-const NAV = [
+const NAV_ALL = [
   ["/", "nav.home"],
   ["/report", "nav.report"],
   ["/map", "nav.map"],
   ["/ops", "nav.ops"],
   ["/insights", "nav.insights"],
+  ["/admin", "nav.admin"],
   ["/about", "nav.about"],
 ];
+const NAV = () => NAV_ALL.filter(([href]) => href !== "/admin" || can("canAdmin"));
 
 const BRAND = `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -50,7 +53,7 @@ function shell() {
           </span>
         </a>
         <nav class="nav" id="nav">
-          ${NAV.map(([href, key]) => `<a href="#${href}" data-path="${href}">${esc(t(key))}</a>`).join("")}
+          ${NAV().map(([href, key]) => `<a href="#${href}" data-path="${href}">${esc(t(key))}</a>`).join("")}
         </nav>
         <div class="topbar-actions">
           <span id="status-slot"></span>
@@ -99,7 +102,7 @@ function shell() {
       </div>
     </footer>
     <nav class="mobile-nav" id="mnav">
-      ${NAV.slice(0, 5).map(([href, key]) => `<a href="#${href}" data-path="${href}">${esc(t(key))}</a>`).join("")}
+      ${NAV().slice(0, 5).map(([href, key]) => `<a href="#${href}" data-path="${href}">${esc(t(key))}</a>`).join("")}
     </nav>`;
 
   const slot = app.querySelector("#status-slot");
@@ -127,6 +130,7 @@ function render() {
     else if (path === "/report") renderReport(view, null, go);
     else if (path === "/map") renderMap(view, null, go, params);
     else if (path === "/ops") renderOps(view, null, go, params);
+    else if (path === "/admin") renderAdmin(view, null, go, params);
     else if (path === "/insights") renderInsights(view, null, go, params);
     else if (path === "/about") renderAbout(view);
     else renderLanding(view, null, go);

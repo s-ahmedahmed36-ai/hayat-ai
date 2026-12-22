@@ -5,21 +5,21 @@
 // configured the role comes from the profiles row the database enforces, so the
 // UI is reflecting an authority rather than granting one.
 
-import { CONFIG } from "./config.js?v=202612222118";
-import { el, esc, toast, modal } from "./util.js?v=202612222118";
-import { t, getLang } from "./i18n.js?v=202612222118";
+import { CONFIG } from "./config.js?v=202612222127";
+import { el, esc, toast, modal } from "./util.js?v=202612222127";
+import { t, getLang } from "./i18n.js?v=202612222127";
 
 const DEMO_ROLE_KEY = "hayat.demoRole";
 let session = null;      // { id, email, role, fullName } | null
 let listeners = new Set();
 
 export const ROLES = {
-  citizen: { label: "Citizen", canTriage: false, canAssign: false, canProgress: false, canSeeOps: false },
-  reviewer: { label: "Reviewer", canTriage: true, canAssign: false, canProgress: true, canSeeOps: true },
-  field: { label: "Field crew", canTriage: false, canAssign: false, canProgress: true, canSeeOps: true },
-  org_admin: { label: "Org admin", canTriage: true, canAssign: true, canProgress: true, canSeeOps: true },
-  super_admin: { label: "Super admin", canTriage: true, canAssign: true, canProgress: true, canSeeOps: true },
-  analyst: { label: "Analyst", canTriage: false, canAssign: false, canProgress: false, canSeeOps: true },
+  citizen: { label: "Citizen", canTriage: false, canAssign: false, canProgress: false, canSeeOps: false, canAdmin: false },
+  reviewer: { label: "Reviewer", canTriage: true, canAssign: false, canProgress: true, canSeeOps: true, canAdmin: false },
+  field: { label: "Field crew", canTriage: false, canAssign: false, canProgress: true, canSeeOps: true, canAdmin: false },
+  org_admin: { label: "Org admin", canTriage: true, canAssign: true, canProgress: true, canSeeOps: true, canAdmin: true },
+  super_admin: { label: "Super admin", canTriage: true, canAssign: true, canProgress: true, canSeeOps: true, canAdmin: true },
+  analyst: { label: "Analyst", canTriage: false, canAssign: false, canProgress: false, canSeeOps: true, canAdmin: false },
 };
 
 export const isBackend = () => !!CONFIG.supabase;
@@ -107,9 +107,10 @@ export async function signOut() {
 export function statusPill() {
   const shared = isBackend();
   const pill = el("button", { class: "pill " + (shared ? "pill-live" : "pill-demo"), style: { cursor: "pointer", border: "none" } });
+  const ar = getLang() === "ar";
   pill.innerHTML = shared
-    ? `<span class="dot"></span>${esc(session ? session.role.replace("_", " ") : "shared · signed out")}`
-    : `<span class="dot"></span>${esc(getLang() === "ar" ? "عرض محلي" : "local demo")}`;
+    ? `<span class="dot"></span>${esc(session ? (ROLES[session.role] || { label: session.role }).label : (ar ? "دخول الموظفين" : "Staff sign in"))}`
+    : `<span class="dot"></span>${esc(ar ? "عرض محلي" : "local demo")}`;
   pill.addEventListener("click", openAccount);
   return pill;
 }
@@ -151,31 +152,30 @@ export function openAccount() {
 }
 
 function authForm() {
+  const ar = getLang() === "ar";
   const body = el("div", { class: "stack" });
   body.innerHTML = `
-    <div class="field"><label for="au-email">Email</label><input type="text" id="au-email" autocomplete="email" /></div>
-    <div class="field"><label for="au-pass">Password</label><input type="text" id="au-pass" autocomplete="current-password" style="-webkit-text-security:disc" /></div>
-    <div class="field" id="au-name-wrap" style="display:none"><label for="au-name">Full name</label><input type="text" id="au-name" /></div>
-    <p class="small dim" id="au-msg"></p>`;
+    <p class="small muted" style="margin:0 0 4px">${ar
+      ? "الحساب للفريق بس. أي حد يقدر يبلّغ من غير حساب، والبلاغ بيتسجل باسم مجهول."
+      : "Accounts are for the team. Anyone can report without one, and the report is filed anonymously."}</p>
+    <div class="field"><label for="au-email">${ar ? "البريد الإلكتروني" : "Email"}</label><input type="text" id="au-email" autocomplete="email" /></div>
+    <div class="field"><label for="au-pass">${ar ? "كلمة السر" : "Password"}</label><input type="text" id="au-pass" autocomplete="current-password" style="-webkit-text-security:disc" /></div>
+    <p class="small dim" id="au-msg">${ar ? "حساب الموظف بيتعمل من شاشة الإدارة." : "Staff accounts are created from the admin screen."}</p>`;
   const m = modal({
-    title: "Sign in",
+    title: ar ? "دخول الفريق" : "Staff sign in",
     body,
-    actions: [
-      { label: "Create account", onclick: () => submit(true) },
-      { label: "Sign in", primary: true, keep: true, onclick: () => submit(false) },
-    ],
+    actions: [{ label: ar ? "إلغاء" : "Cancel" }, { label: ar ? "دخول" : "Sign in", primary: true, keep: true, onclick: () => submit() }],
   });
-  async function submit(create) {
+  async function submit() {
     const email = body.querySelector("#au-email").value.trim();
     const pass = body.querySelector("#au-pass").value;
-    const name = body.querySelector("#au-name").value.trim();
     const msg = body.querySelector("#au-msg");
-    if (!email || !pass) { msg.textContent = "Email and password are required."; return; }
+    if (!email || !pass) { msg.textContent = ar ? "البريد وكلمة السر مطلوبين." : "Email and password are required."; return; }
     try {
-      msg.textContent = create ? "Creating…" : "Signing in…";
-      create ? await signUp(email, pass, name) : await signIn(email, pass);
+      msg.textContent = ar ? "بيدخل…" : "Signing in…";
+      await signIn(email, pass);
       m.close();
-      toast(create ? "Account created" : "Signed in");
+      toast(ar ? "تم الدخول" : "Signed in");
       location.reload();
     } catch (err) {
       msg.textContent = err.message || String(err);

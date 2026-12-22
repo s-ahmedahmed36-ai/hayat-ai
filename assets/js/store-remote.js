@@ -6,7 +6,7 @@
 //
 // Status: written, NOT yet exercised against a live project.
 
-import { CONFIG } from "./config.js?v=202612222118";
+import { CONFIG } from "./config.js?v=202612222127";
 
 let clientPromise = null;
 let state = { meta: null, districts: [], reports: [], audit: [] };
@@ -28,6 +28,23 @@ async function client() {
   return clientPromise;
 }
 
+// A stored photo is either a path inside the public bucket or a static demo file.
+const photoUrl = (path) => {
+  if (!path) return null;
+  if (/^(https?:|data:|assets\/)/.test(path)) return path;
+  return `${CONFIG.supabase.url}/storage/v1/object/public/report-photos/${path}`;
+};
+
+const dataUrlToBlob = (dataUrl) => {
+  if (!dataUrl || !dataUrl.startsWith("data:")) return null;
+  const [head, body] = dataUrl.split(",");
+  const mime = (head.match(/data:([^;]+)/) || [])[1] || "image/jpeg";
+  const bin = atob(body);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new Blob([bytes], { type: mime });
+};
+
 // ---------- mapping: database row <-> view shape ----------
 const rowToReport = (row) => ({
   id: row.id,
@@ -35,7 +52,7 @@ const rowToReport = (row) => ({
   description: { ar: row.description_ar || "", en: row.description_en || "" },
   lat: row.lat, lng: row.lng,
   district_id: row.district_id,
-  photo: row.report_media && row.report_media.length ? row.report_media[0].storage_path : null,
+  photo: row.report_media && row.report_media.length ? photoUrl(row.report_media[0].storage_path) : null,
   status: row.status,
   created_at: row.created_at,
   updated_at: row.updated_at,
@@ -144,12 +161,15 @@ export async function addReport(data) {
   const { data: inserted, error } = await sb.from("reports").insert(row).select(REPORT_SELECT).single();
   if (error) throw error;
 
-  // photo first (if any), then attach it to the report
-  if (data.photoBlob && user) {
+  // the photo, if there is one, goes to the public bucket and then onto the row
+  const blob = data.photoBlob || dataUrlToBlob(data.photo);
+  if (blob && user) {
     const path = `${user.id}/${inserted.id}.jpg`;
-    const up = await sb.storage.from("report-photos").upload(path, data.photoBlob, { contentType: "image/jpeg", upsert: true });
+    const up = await sb.storage.from("report-photos").upload(path, blob, { contentType: "image/jpeg", upsert: true });
     if (!up.error) {
       await sb.from("report_media").insert({ report_id: inserted.id, storage_path: path, mime_type: "image/jpeg", created_by: user.id });
+    } else {
+      console.warn("photo upload failed:", up.error.message);
     }
   }
   await refresh();
@@ -204,6 +224,38 @@ async function refreshAudit() {
 export const auditLog = () => state.audit;
 
 export async function reset() { throw new Error("the remote store has no reset: reports are shared"); }
+
+// ---------- staff ----------
+export async function crews() {
+  const sb = await client();
+  const { data, error } = await sb.from("crews").select("id, name, categories, active").eq("active", true).order("name");
+  if (error) throw error;
+  return data || [];
+}
+
+export async function staff() {
+  const sb = await client();
+  const { data, error } = await sb.from("profiles")
+    .select("id, full_name, email, role, crew_id, created_at")
+    .order("created_at", { ascending: true });
+  if (error) throw error;
+  return data || [];
+}
+
+export async function createStaff({ email, password, fullName, role, crewId }) {
+  const sb = await client();
+  const { data, error } = await sb.rpc("create_staff", {
+    p_email: email, p_password: password, p_full_name: fullName, p_role: role, p_crew: crewId || null,
+  });
+  if (error) throw error;
+  return data;
+}
+
+export async function setStaffCrew(userId, crewId) {
+  const sb = await client();
+  const { error } = await sb.rpc("set_staff_crew", { p_user: userId, p_crew: crewId || null });
+  if (error) throw error;
+}
 
 // ---------- auth ----------
 export async function signUp(email, password, fullName) {

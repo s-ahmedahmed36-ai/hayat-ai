@@ -10,7 +10,7 @@
 // Views import from here and never learn which one is live. Swapping backends is
 // therefore a config change, not a rewrite.
 
-import { CONFIG } from "./config.js?v=202612222118";
+import { CONFIG } from "./config.js?v=202612222127";
 
 const listeners = new Set();
 let impl = null;
@@ -26,7 +26,7 @@ export function isShared() {
 
 async function load() {
   if (!impl) {
-    impl = CONFIG.supabase ? await import("./store-remote.js?v=202612222118") : await import("./store-local.js?v=202612222118");
+    impl = CONFIG.supabase ? await import("./store-remote.js?v=202612222127") : await import("./store-local.js?v=202612222127");
     impl.subscribe(() => listeners.forEach((fn) => fn(getState())));
   }
   return impl;
@@ -58,6 +58,19 @@ export async function assign(id, team) { await load(); return impl.assign(id, te
 export async function merge(childId, parentId) { await load(); return impl.merge(childId, parentId); }
 export function auditLog() { return impl ? impl.auditLog() : []; }
 export async function reset() { await load(); return impl.reset(); }
+
+export async function crews() { await load(); return impl.crews ? impl.crews() : []; }
+export async function staff() { await load(); return impl.staff ? impl.staff() : []; }
+export async function createStaff(payload) {
+  await load();
+  if (!impl.createStaff) throw new Error("staff accounts need the shared backend");
+  return impl.createStaff(payload);
+}
+export async function setStaffCrew(userId, crewId) {
+  await load();
+  if (!impl.setStaffCrew) throw new Error("staff accounts need the shared backend");
+  return impl.setStaffCrew(userId, crewId);
+}
 export async function confirm(id) {
   await load();
   if (impl.confirm) return impl.confirm(id);

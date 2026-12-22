@@ -1,7 +1,7 @@
 // Data layer: seed file + a local overlay of everything the user does.
 // In a server deployment this module is the only file that changes (fetch -> API).
 
-import { haversine } from "./util.js?v=202612222118";
+import { haversine } from "./util.js?v=202612222127";
 
 const SEED_URL = "data/seed.json";
 const LS_KEY = "hayat.overlay.v1";
@@ -160,3 +160,15 @@ export async function reset() {
   await init(true);
   return state;
 }
+
+// ---------- staff ----------
+// The local store has no accounts: roles are a preview switch, so these exist
+// only so the admin screen can explain that it needs the shared backend.
+export function crews() {
+  const names = new Set();
+  for (const r of state.reports) if (r.assigned_to) names.add(r.assigned_to);
+  return [...names].sort().map((name, i) => ({ id: "demo-crew-" + i, name, categories: [], active: true }));
+}
+export function staff() { return []; }
+export function createStaff() { throw new Error("staff accounts need the shared backend"); }
+export function setStaffCrew() { throw new Error("staff accounts need the shared backend"); }
