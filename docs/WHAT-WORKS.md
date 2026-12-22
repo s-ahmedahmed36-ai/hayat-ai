@@ -28,12 +28,22 @@ The CLIP figure is measured on the same 15 photos the demo displays, so it is a 
 - Bilingual AR/EN interface with RTL, Arabic-Indic numerals and bilingual report text.
 - Persistence in `localStorage`, with a reset in the footer.
 
+## Shared backend (live)
+
+Reports now live in Postgres on Supabase (project `rcttskqyygnolyfebvsc`, region eu-central-1) and every visitor reads the same rows:
+
+- Reading is public: a signed-out browser loads the map, the queue and the insights from the database.
+- Writing needs an identity. A visitor with no account gets an anonymous Supabase session on first submit, so anyone can report without signing up; the row records their real uid.
+- Roles are enforced by row level security, not by the interface. A citizen cannot change a status, assign a crew, or insert a report that is already resolved; measured on the live project, those writes return zero rows or a policy violation while a normal read succeeds.
+- The priority score, the status transition rules and the audit trail are computed in the database, so a client cannot invent them.
+- Demo rows carry `is_demo = true` and the interface labels them.
+
 ## Not built, and why
 
 | Gap | Reason |
 | --- | --- |
-| Accounts and enforced roles | No server yet. The role switch changes the UI only, and the audit log records whichever role the browser claims. Real enforcement needs the database policies already written in `supabase/schema.sql`; until they are deployed a determined user can edit their own storage. |
-| Shared data between devices | Static hosting. Reports you create live in your browser. |
+| Staff accounts | The database enforces the six roles, but there is no admin screen yet for creating a reviewer or a crew account. Until then an operator has to be promoted with one SQL statement. |
+| Email or SMS notifications | Nothing sends mail or texts yet; the status change is written and the audit log records it, but nobody is told. |
 | Notifications (email, SMS, push) | Needs a backend worker reading status transitions. |
 | Photo upload storage | Photos stay in the browser as compressed data URLs; seed photos are static files. |
 | Predictive forecasting | 92 sample reports cannot support a forecast. The platform detects patterns and anomalies and says so. |
