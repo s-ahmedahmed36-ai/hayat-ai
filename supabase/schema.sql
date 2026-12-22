@@ -373,6 +373,27 @@ create policy votes_own_insert on report_votes for insert with check (auth.uid()
 drop policy if exists votes_own_delete on report_votes;
 create policy votes_own_delete on report_votes for delete using (auth.uid() = user_id);
 
+-- ---------- table privileges ----------
+-- RLS decides which rows; grants decide whether the role may touch the table at
+-- all. Both are needed: a policy without a grant still answers 401.
+grant usage on schema public to anon, authenticated;
+
+grant select on organizations, districts, crews, reports, report_media, report_events, report_votes
+  to anon, authenticated;
+
+grant select, insert, update on reports        to authenticated;
+grant select, insert            on report_media to authenticated;
+grant select, insert, delete    on report_votes to authenticated;
+grant select, update            on profiles     to authenticated;
+
+grant usage, select on sequence report_seq to authenticated;
+
+grant execute on function current_role_name() to anon, authenticated;
+grant execute on function is_staff() to authenticated;
+grant execute on function report_priority_level(integer) to anon, authenticated;
+grant execute on function compute_priority(report_category, text, double precision, double precision, numeric, timestamptz, timestamptz)
+  to anon, authenticated;
+
 -- ---------- storage ----------
 -- insert into storage.buckets (id, name, public) values ('report-photos','report-photos', true);
 -- policies on storage.objects:
