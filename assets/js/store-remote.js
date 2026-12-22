@@ -6,7 +6,7 @@
 //
 // Status: written, NOT yet exercised against a live project.
 
-import { CONFIG } from "./config.js?v=202612222112";
+import { CONFIG } from "./config.js?v=202612222118";
 
 let clientPromise = null;
 let state = { meta: null, districts: [], reports: [], audit: [] };
@@ -118,6 +118,14 @@ export function nextId() { return "HAY-…"; } // the database assigns the id
 // ---------- writes ----------
 export async function addReport(data) {
   const sb = await client();
+  // A visitor with no account still has to be somebody the database can trust:
+  // an anonymous Supabase session gives them a real uid, and row level security
+  // still limits them to creating reports, never to triaging them.
+  let { data: { session } } = await sb.auth.getSession();
+  if (!session) {
+    const { error: anonError } = await sb.auth.signInAnonymously();
+    if (anonError) throw anonError;
+  }
   const { data: { user } } = await sb.auth.getUser();
   const row = {
     category: data.category,
